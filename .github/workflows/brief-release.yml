@@ -23,7 +23,7 @@ concurrency:
 jobs:
   release:
     name: Release checks (${{ matrix.browser }})
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # Supported by the pinned Playwright version.
     timeout-minutes: 15
     strategy:
       fail-fast: false
