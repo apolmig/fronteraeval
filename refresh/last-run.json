@@ -1,15 +1,15 @@
 {
   "schema_version": "2.1.0",
   "status": "completed",
-  "refreshed_at": "2026-11-13T19:56:20.170Z",
-  "source_observed_at": "2026-11-13T19:16:09.308Z",
-  "generated_at": "2026-11-13T19:53:27.315Z",
-  "inspect_source_commit": "a68dade7efb803ef50c8442d3f16264b293d1414",
-  "records": 333,
-  "source_groups": 213,
+  "refreshed_at": "2026-11-29T12:42:30.235Z",
+  "source_observed_at": "2026-11-29T12:41:30.418Z",
+  "generated_at": "2026-11-29T12:41:30.418Z",
+  "inspect_source_commit": "4ac793725d7d39e6407bfe4768b59f5d869c3090",
+  "records": 346,
+  "source_groups": 226,
   "methodological_reviews": {
-    "reviewed_records": 30,
-    "needs_reevaluation": 0,
+    "reviewed_records": 29,
+    "needs_reevaluation": 1,
     "documentary": 30,
     "independently_replicated": 0,
     "registry_entries": 30,
@@ -18,24 +18,24 @@
   "source_resolution": {
     "verified": 73,
     "source_derived": 3,
-    "paper_only": 257,
+    "paper_only": 270,
     "host_only": 0,
     "unresolved": 0
   },
   "papers": {
-    "present_records": 309,
+    "present_records": 322,
     "not_found_records": 15,
     "not_applicable_records": 9,
-    "unique_arxiv_papers": 160,
-    "arxiv_metadata_resolved": 160,
+    "unique_arxiv_papers": 167,
+    "arxiv_metadata_resolved": 167,
     "arxiv_metadata_pending": 0,
-    "metadata_request_failures": 1
+    "metadata_request_failures": 0
   },
   "upstream_enrichment": {
     "internal_entries": 250,
-    "register_entries": 59,
-    "reported_result_entries": 10,
-    "linked_resources": 1494
+    "register_entries": 72,
+    "reported_result_entries": 13,
+    "linked_resources": 1546
   },
   "quality": {
     "source_resolution_problems": 0,
@@ -45,11 +45,11 @@
     "unresolved_records": 0
   },
   "source_links": {
-    "audited_at": "2026-11-13T19:55:04.810Z",
-    "unique_urls": 605,
-    "reachable": 599,
+    "audited_at": "2026-11-29T12:42:30.149Z",
+    "unique_urls": 632,
+    "reachable": 629,
     "restricted": 2,
-    "transient": 4,
+    "transient": 1,
     "critical_missing": 0,
     "reviewed_missing": 0
   }

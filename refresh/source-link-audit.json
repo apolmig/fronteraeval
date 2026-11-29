@@ -1,16 +1,15 @@
 {
   "schema_version": "1.2.0",
-  "generated_at": "2026-11-13T19:55:04.810Z",
-  "inspect_source_commit": "a68dade7efb803ef50c8442d3f16264b293d1414",
+  "generated_at": "2026-11-29T12:42:30.149Z",
+  "inspect_source_commit": "4ac793725d7d39e6407bfe4768b59f5d869c3090",
   "policy": "Confirmed 404/410 responses are treated as missing only after a GET verification. Access restrictions, rate limits, timeouts and server errors are reported separately and do not by themselves establish that a source is broken.",
   "totals": {
-    "catalogue_records": 333,
-    "unique_urls": 605,
+    "catalogue_records": 346,
+    "unique_urls": 632,
     "critical_urls": 108,
-    "reachable": 599,
+    "reachable": 629,
     "restricted": 2,
-    "network-error": 3,
-    "transient": 1,
+    "network-error": 1,
     "critical_missing": 0,
     "reviewed_missing": 0
   },
@@ -30,57 +29,8 @@
       "category": "restricted",
       "method": "HEAD",
       "final_url": "https://huggingface.co/datasets/livebench/%7Bmath,reasoning,coding,language,data_analysis,instruction_following%7D",
-      "elapsed_ms": 88,
+      "elapsed_ms": 71,
       "error": null
-    },
-    {
-      "url": "https://openaipublic.blob.core.windows.net/simple-evals/browse_comp_test_set.csv",
-      "roles": [
-        "implementation",
-        "reference-implementation"
-      ],
-      "records": [
-        "inspect:browse_comp"
-      ],
-      "critical": false,
-      "status": null,
-      "category": "network-error",
-      "method": "GET",
-      "elapsed_ms": 23,
-      "error": "fetch failed"
-    },
-    {
-      "url": "https://openaipublic.blob.core.windows.net/simple-evals/gpqa_diamond.csv",
-      "roles": [
-        "implementation",
-        "reference-implementation"
-      ],
-      "records": [
-        "inspect:gpqa_diamond"
-      ],
-      "critical": false,
-      "status": null,
-      "category": "network-error",
-      "method": "GET",
-      "elapsed_ms": 39,
-      "error": "fetch failed"
-    },
-    {
-      "url": "https://openaipublic.blob.core.windows.net/simple-evals/simple_qa_test_set.csv",
-      "roles": [
-        "implementation",
-        "reference-implementation"
-      ],
-      "records": [
-        "inspect:simpleqa",
-        "inspect:simpleqa_verified"
-      ],
-      "critical": false,
-      "status": null,
-      "category": "network-error",
-      "method": "GET",
-      "elapsed_ms": 38,
-      "error": "fetch failed"
     },
     {
       "url": "https://openreview.net/pdf?id=2GmDdhBdDk",
@@ -95,7 +45,7 @@
       "category": "restricted",
       "method": "HEAD",
       "final_url": "https://openreview.net/pdf?id=2GmDdhBdDk",
-      "elapsed_ms": 135,
+      "elapsed_ms": 184,
       "error": null
     },
     {
@@ -109,12 +59,11 @@
         "inspect:onet_m6"
       ],
       "critical": false,
-      "status": 503,
-      "category": "transient",
-      "method": "HEAD",
-      "final_url": "https://www.niets.or.th/en",
-      "elapsed_ms": 8574,
-      "error": null
+      "status": null,
+      "category": "network-error",
+      "method": "GET",
+      "elapsed_ms": 20663,
+      "error": "fetch failed"
     }
   ]
 }
