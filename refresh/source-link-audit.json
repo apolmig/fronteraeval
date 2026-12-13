@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
-  "generated_at": "2026-12-06T10:37:41.605Z",
-  "inspect_source_commit": "b4353165b10f40f71aa9b1dbb029cecb0e01389f",
+  "generated_at": "2026-12-13T16:15:59.881Z",
+  "inspect_source_commit": "463b5bd38e1b2c537a9ba771770912e248cc5882",
   "policy": "Confirmed 404/410 responses are treated as missing only after a GET verification. Access restrictions, rate limits, timeouts and server errors are reported separately and do not by themselves establish that a source is broken.",
   "totals": {
     "catalogue_records": 346,
@@ -29,7 +29,7 @@
       "category": "restricted",
       "method": "HEAD",
       "final_url": "https://huggingface.co/datasets/livebench/%7Bmath,reasoning,coding,language,data_analysis,instruction_following%7D",
-      "elapsed_ms": 164,
+      "elapsed_ms": 24,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "category": "restricted",
       "method": "HEAD",
       "final_url": "https://openreview.net/pdf?id=2GmDdhBdDk",
-      "elapsed_ms": 132,
+      "elapsed_ms": 56,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "status": null,
       "category": "network-error",
       "method": "GET",
-      "elapsed_ms": 20578,
+      "elapsed_ms": 20751,
       "error": "fetch failed"
     }
   ]
