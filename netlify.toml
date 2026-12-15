@@ -22,3 +22,13 @@
   from = "/carta"
   to = "https://carta-seguridad-ia.netlify.app/"
   status = 200
+
+[[redirects]]
+  from = "/carta/api/firmas"
+  to = "https://carta-seguridad-ia.netlify.app/api/firmas"
+  status = 200
+
+[[redirects]]
+  from = "/carta/*"
+  to = "https://carta-seguridad-ia.netlify.app/carta/:splat"
+  status = 200
