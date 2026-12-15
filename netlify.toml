@@ -16,3 +16,9 @@
   [headers.values]
     Cache-Control = "no-store"
     X-Robots-Tag = "noindex"
+
+# La carta se mantiene en un proyecto independiente del catálogo.
+[[redirects]]
+  from = "/carta"
+  to = "https://carta-seguridad-ia.netlify.app/"
+  status = 200
