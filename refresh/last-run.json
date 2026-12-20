@@ -1,12 +1,12 @@
 {
   "schema_version": "2.1.0",
   "status": "completed",
-  "refreshed_at": "2026-12-13T16:15:59.966Z",
-  "source_observed_at": "2026-12-13T16:15:04.366Z",
-  "generated_at": "2026-12-13T16:15:04.366Z",
-  "inspect_source_commit": "463b5bd38e1b2c537a9ba771770912e248cc5882",
-  "records": 346,
-  "source_groups": 226,
+  "refreshed_at": "2026-12-20T08:29:00.328Z",
+  "source_observed_at": "2026-12-20T08:28:01.303Z",
+  "generated_at": "2026-12-20T08:28:01.303Z",
+  "inspect_source_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+  "records": 347,
+  "source_groups": 227,
   "methodological_reviews": {
     "reviewed_records": 29,
     "needs_reevaluation": 1,
@@ -18,24 +18,24 @@
   "source_resolution": {
     "verified": 73,
     "source_derived": 3,
-    "paper_only": 270,
+    "paper_only": 271,
     "host_only": 0,
     "unresolved": 0
   },
   "papers": {
-    "present_records": 322,
+    "present_records": 323,
     "not_found_records": 15,
     "not_applicable_records": 9,
-    "unique_arxiv_papers": 167,
-    "arxiv_metadata_resolved": 167,
+    "unique_arxiv_papers": 168,
+    "arxiv_metadata_resolved": 168,
     "arxiv_metadata_pending": 0,
     "metadata_request_failures": 0
   },
   "upstream_enrichment": {
     "internal_entries": 250,
-    "register_entries": 72,
+    "register_entries": 73,
     "reported_result_entries": 13,
-    "linked_resources": 1546
+    "linked_resources": 1550
   },
   "quality": {
     "source_resolution_problems": 0,
@@ -45,9 +45,9 @@
     "unresolved_records": 0
   },
   "source_links": {
-    "audited_at": "2026-12-13T16:15:59.881Z",
-    "unique_urls": 632,
-    "reachable": 629,
+    "audited_at": "2026-12-20T08:29:00.258Z",
+    "unique_urls": 635,
+    "reachable": 632,
     "restricted": 2,
     "transient": 1,
     "critical_missing": 0,
