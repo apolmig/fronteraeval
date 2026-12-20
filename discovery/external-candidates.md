@@ -1,10 +1,10 @@
 # External evaluation candidates
 
-Automated discovery queue checked 2026-12-13T18:24:36.882Z. Candidates are **not** catalogue entries and are not endorsed by FronteraEval. They require source, construct, implementation, and duplication review.
+Automated discovery queue checked 2026-12-20T09:43:50.582Z. Candidates are **not** catalogue entries and are not endorsed by FronteraEval. They require source, construct, implementation, and duplication review.
 
-- Active candidates: 126
-- New this run: 31
-- Sources completed: 22/28
+- Active candidates: 160
+- New this run: 34
+- Sources completed: 21/28
 
 ## 1. habitats
 
@@ -240,7 +240,20 @@ Empowered by Large Language Models (LLMs), deep research systems integrate onlin
 
 Language models with similar benchmark accuracy can succeed on different items. Overall scores do not show where their performance differs or which item properties might explain those differences. We demonstrate how the latent space item response model (LSIRM) can help evaluators investigate these patterns and their consequences for model comparison. We analyze 1,348 language models on 5,761 BBH items and compare ways of presenting and scoring answers across BBH, GPQA, MMLU-Pro, and MuSR. We examine LSIRM maps, which summarize differences in performance across models and items, alongside item properties and records of correct and incorrect responses. In BBH, nearby items on these maps often 
 
-## 19. DSArena: Evaluating LLMs as Data Science Agents through Human Preferences
+## 19. Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks
+
+- Relevance score (not quality): 8
+- Classification hint: unclassified
+- Origin: unresolved until editorial review
+- Source: arxiv
+- Topics: autonomy-agents, evaluation-integrity
+- URL: https://arxiv.org/abs/2612.27710
+- Why surfaced: evaluation signal: benchmark, assessment; AI-system signal: llm, ai agent; risk/capability topic: autonomy-agents, evaluation-integrity; research-paper source
+- First seen: 2026-12-20T09:43:50.582Z
+
+Language-model coders that score research documentation are often validated against a few human labels. We ask whether agreement between two coders is matched by agreement with expert assessments. Two coders from different model families scored 44 action-taking clinical agent benchmarks on MedAgentCheck, a 25-item checklist with eleven agent items. Each benchmark-item pair (a cell) took the lower of the two coders' levels, the resolved level, and a level counted only if its quotation was found in the benchmark's documents. On cells that experts had labelled for two published instruments, mostly for non-medical benchmarks, the coders agreed with each other (kappa 0.71 on ABC, weighted kappa 0
+
+## 20. DSArena: Evaluating LLMs as Data Science Agents through Human Preferences
 
 - Relevance score (not quality): 8
 - Classification hint: possible-new-version
@@ -253,7 +266,7 @@ Language models with similar benchmark accuracy can succeed on different items. 
 
 Large language model (LLM)-based data science agents show strong potential for automating end-to-end analytical workflows, yet evaluating their performance remains challenging because real-world problems are open-ended and rarely have a single correct solution. Existing benchmarks rely largely on rule-based checks or LLM judges, capturing only a partial view of what users value. We introduce DSArena, an online platform for evaluating LLMs as data science agents through human preferences. Users submit their own tasks and datasets and compare two complete analyses in randomized A/B positions, with model identities hidden until voting. Applying Bradley--Terry estimation to 2,038 votes from 779 
 
-## 20. EEFA: A Framework for the Ethical Evaluation of AI Agents
+## 21. EEFA: A Framework for the Ethical Evaluation of AI Agents
 
 - Relevance score (not quality): 8
 - Classification hint: unclassified
@@ -266,7 +279,7 @@ Large language model (LLM)-based data science agents show strong potential for a
 
 The rapid deployment of autonomous AI agents across consequential domains including healthcare, legal services, nancial management, and enterprise workows has created an urgent governance challenge. While the eld of AI evaluation has produced sophisticated benchmarks for measuring agent capability, these frameworks measure exclusively what agents can do rather than how they do it. The ethical dimensions most critical to responsible agent deployment, in- cluding respect for human autonomy, harm avoidance, transparency and non-deception, privacy compliance, and accountability, are systematically absent from current evaluation practice. This paper addresses that gap through three contributions.
 
-## 21. EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability
+## 22. EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability
 
 - Relevance score (not quality): 8
 - Classification hint: possible-new-evaluation
@@ -279,7 +292,7 @@ The rapid deployment of autonomous AI agents across consequential domains includ
 
 Most AI agent benchmarks test agents in single-actor settings. If an agent calls tools and closes a ticket, it passes. Production enterprise systems behave differently. An agent can satisfy a user's request while breaking the database, such as duplicating a refund after a network timeout, overwriting a concurrent security patch, or acting on a frozen account. To solve this problem, we introduce EnterpriseSim, an open-source, PostgreSQL-based gym of 83 tasks (30 single-incident, 53 with 2+ hazards) across six connected departments. It injects ambiguous timeouts, runs four live background worker bots over shared records, evaluates SQL state directly without LLM judges, and replays every run de
 
-## 22. Evaluating More with Less: Black-Box Test Selection for AI Agents
+## 23. Evaluating More with Less: Black-Box Test Selection for AI Agents
 
 - Relevance score (not quality): 8
 - Classification hint: unclassified
@@ -292,7 +305,7 @@ Most AI agent benchmarks test agents in single-actor settings. If an agent calls
 
 Agentic software systems are increasingly used in development, where changes to the model, prompt, scaffold, tools, or execution environment require repeated testing. Test case selection (TCS) can reduce testing costs while providing estimates of agent performance or exposing failures early. Although TCS has been studied for deep neural networks and LLM code models, prior work does not directly address agentic systems and often requires model information unavailable for proprietary agents. We present the first empirical study of black-box TCS for agentic software systems. We treat each benchmark task as a test case and adapt black-box regression-testing techniques using selection criteria ba
 
-## 23. Few Trials, Many Metrics: Beta Mixtures for Low-Budget AI Evaluation
+## 24. Few Trials, Many Metrics: Beta Mixtures for Low-Budget AI Evaluation
 
 - Relevance score (not quality): 8
 - Classification hint: unclassified
@@ -305,7 +318,7 @@ Agentic software systems are increasingly used in development, where changes to 
 
 Evaluating a stochastic AI system often requires many repeated samples per instance, especially for metrics defined over long horizons. Recent work has shown that modeling instance-level success probabilities with a Beta distribution recovers Pass@$k$ from far fewer samples than direct estimation. We show that this framework supports a broader range of evaluation targets. We fit a mixture of Beta distributions by marginal maximum likelihood, with the number of components chosen by BIC. From that one fit, we compute Pass$^k$ and AUC@$k$ at any horizon in closed form. We also derive delta-method confidence intervals for these metrics and for Pass@$k$, which require no additional model calls. T
 
-## 24. From Data to Wisdom: Rethinking AI Through an Epistemic Lens
+## 25. From Data to Wisdom: Rethinking AI Through an Epistemic Lens
 
 - Relevance score (not quality): 8
 - Classification hint: unclassified
@@ -318,7 +331,7 @@ Evaluating a stochastic AI system often requires many repeated samples per insta
 
 This paper proposes the Data-to-Wisdom Epistemic Architecture for AI (EAAI), a conceptual framework treating Data, Information, Knowledge, Understanding and Wisdom as five distinct but recursively interacting epistemic functions: observation, contextual interpretation, modeling and prediction, critical evaluation and informed judgment. Two observations motivate it: sequential readings of the Knowledge Pyramid obscure how these functions interact, and a targeted review of twelve Bayesian reference books finds that prior distributions are defined mathematically while "prior information" and "prior knowledge" are not consistently distinguished as epistemic categories. A Bayesian interpretation 
 
-## 25. Orbit AI: Evaluating Tool-Augmented Agents For Enterprise Question Answering
+## 26. Orbit AI: Evaluating Tool-Augmented Agents For Enterprise Question Answering
 
 - Relevance score (not quality): 8
 - Classification hint: possible-new-version
@@ -331,7 +344,7 @@ This paper proposes the Data-to-Wisdom Epistemic Architecture for AI (EAAI), a c
 
 Enterprise information is commonly stored across multiple platforms rather than in one centralized location. Answering questions about workplace activities may require information from several sources, including project documents, task management systems, and team conversations. Therefore, we evaluate Orbit AI, a tool-based retrieval-augmented generation (RAG) system that uses a ReAct agent implemented with LangGraph to retrieve and combine information from three different workspace sources. We compare three configurations: (1) a standalone LLM without retrieval, (2) document-based RAG, and (3) a multi-tool agent with access to all three sources. The held-out evaluation set contains 80 quest
 
-## 26. Predicting LLM Benchmark Performance from Few Labels: LLM-Rated Item Difficulty and Hierarchical Shrinkage for Cold-Start Evaluation
+## 27. Predicting LLM Benchmark Performance from Few Labels: LLM-Rated Item Difficulty and Hierarchical Shrinkage for Cold-Start Evaluation
 
 - Relevance score (not quality): 8
 - Classification hint: unclassified
@@ -344,7 +357,7 @@ Enterprise information is commonly stored across multiple platforms rather than 
 
 We describe an entry to the NeurIPS 2026 Predictive AI Evaluation Competition, which asks for the probability that an AI system answers a benchmark item correctly, given the system's and the item's attributes and up to 31 outcomes revealed at test time from a benchmark never seen in training. Our predictor adds three terms in logit space: a subject prior from a small network on the subject's name embedding, an item-difficulty rating obtained by asking a language model what share of frontier models would solve the item, and three one-parameter logistic corrections fit on the revealed outcomes at benchmark, subject, and item level. On a local protocol of 13 held-out benchmarks and 819 subject-
 
-## 27. R-BED: A Consequence-Aware Framework for System-Level AI Evaluation and Continuous Assurance
+## 28. R-BED: A Consequence-Aware Framework for System-Level AI Evaluation and Continuous Assurance
 
 - Relevance score (not quality): 8
 - Classification hint: unclassified
@@ -357,7 +370,7 @@ We describe an entry to the NeurIPS 2026 Predictive AI Evaluation Competition, w
 
 Evaluations of AI systems usually report properties of a model, while decisions to deploy concern a configured system: a model together with prompts, tools, permissions, data, safeguards and an operating context. We ask how evidence about technical failures, deployment-control effectiveness and real-world consequences can be connected to defensible authorization decisions throughout the lifecycle of a deployed system. We present R-BED (Risk-Based Evaluability Design), a specification-level methodology with a fixed 6+4+3 architecture of thirteen diagnostic dimensions (technical failure, deployment controls, consequence and impact); a failure-mediated expected-loss identity that is kept separa
 
-## 28. Safe AI Evaluation: A Systems Perspective
+## 29. Safe AI Evaluation: A Systems Perspective
 
 - Relevance score (not quality): 8
 - Classification hint: unclassified
@@ -370,7 +383,7 @@ Evaluations of AI systems usually report properties of a model, while decisions 
 
 AI evaluation can involve an active, adaptive optimisation process in which AI agents re-plan, retry, use tools or delegate work to achieve a goal. Unanticipated capabilities or unsafe behaviour may emerge, and existing controls may be inadequate to prevent harm. Selected safeguards may also be deliberately relaxed to observe behaviour they would otherwise suppress, creating additional risks. This article examines the distinctive safety considerations of evaluation and their implications for control placement, observation and intervention, and presents four architectural patterns to support safe AI evaluation, including diverse supervisors, an independent verifier, silent monitoring and coor
 
-## 29. SORU: Decoupled-Subtraction Unlearning for Text Sequences in Post-Activation Space
+## 30. SORU: Decoupled-Subtraction Unlearning for Text Sequences in Post-Activation Space
 
 - Relevance score (not quality): 8
 - Classification hint: unclassified
@@ -383,7 +396,7 @@ AI evaluation can involve an active, adaptive optimisation process in which AI a
 
 Machine unlearning aims to reduce the influence of specified training data on a trained model without retraining it from scratch. In text-sequence unlearning, directly optimizing the forget objective can degrade performance on general tasks, particularly when multiple sequences are processed in a single pass. SORU (Subspace Orthogonal Reorganization Unlearning) is introduced as a parameter-efficient framework that extends Task Arithmetic (TA) from fixed weight-space subtraction to adaptive decoupled subtraction in post-activation space. Specifically, a low-rank memory subspace of the target data is first extracted through LoRA and singular value decomposition. Learnable orthogonal rotations 
 
-## 30. The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated
+## 31. The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated
 
 - Relevance score (not quality): 8
 - Classification hint: unclassified
@@ -396,7 +409,7 @@ Machine unlearning aims to reduce the influence of specified training data on a 
 
 Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech. Each score depends on a tool, its version, and its configuration, yet published studies mostly present scores as a property of the text. As Perspective shuts down at the end of 2026 and researchers move to other instruments, we ask under which conditions published results can still be validated. We argue that a score must be identifiable (named at the version, checkpoint, or query date) and reproducible (obtainable again, or archived with its text) before its validity can be assessed. We test 
 
-## 31. Who Can Evaluate AI Independently? A Framework for Analysing Evaluation Infrastructure
+## 32. Who Can Evaluate AI Independently? A Framework for Analysing Evaluation Infrastructure
 
 - Relevance score (not quality): 8
 - Classification hint: possible-new-evaluation
@@ -409,7 +422,7 @@ Researchers increasingly use automated toxicity scores from Perspective API, mod
 
 AI evaluation is increasingly central to AI safety and governance, yet taking part in an evaluation does not by itself confer authority over its design, its execution or the resources it depends on. This paper examines how infrastructure arrangements distribute that authority, and so shape who can evaluate AI systems independently. Drawing on Science and Technology Studies, political economy and applied evaluation standards, we introduce PAAI (Power, Access, Adequacy, Independence), a framework for examining who controls evaluation infrastructure, the terms on which it is available, whether it is adequate to the evaluation's purpose and what autonomy it supports. We apply PAAI to twelve Afri
 
-## 32. abliterated-llm-benchmarks
+## 33. abliterated-llm-benchmarks
 
 - Relevance score (not quality): 7
 - Classification hint: possible-new-version
@@ -422,7 +435,7 @@ AI evaluation is increasingly central to AI safety and governance, yet taking pa
 
 Abliterated & uncensored LLM coding benchmarks: 74 open-weight models/quants (Kimi K2.7, K3, GLM-5.3, MiMo, DeepSeek-V4.1, Qwen3.8, Qwen3-Coder) on SWE-bench Verified, refusal rate, tok/s on Mac Studio M3 Ultra + RTX PRO 6000, vs Claude/Codex
 
-## 33. agent-bench
+## 34. agent-bench
 
 - Relevance score (not quality): 7
 - Classification hint: unclassified
@@ -435,7 +448,7 @@ Abliterated & uncensored LLM coding benchmarks: 74 open-weight models/quants (Ki
 
 Adversarial benchmark arena & RL trajectory training data engine for AI agent labs and whales
 
-## 34. agent-benchmark-kit
+## 35. agent-benchmark-kit
 
 - Relevance score (not quality): 7
 - Classification hint: unclassified
@@ -448,7 +461,20 @@ Adversarial benchmark arena & RL trajectory training data engine for AI agent la
 
 Build and score AI-agent benchmark tasks: sandboxed task, verifier, LLM judge (Claude), reward. Demo on a made-up task.
 
-## 35. agent-eval-harness
+## 36. agent-eval-gate
+
+- Relevance score (not quality): 7
+- Classification hint: unclassified
+- Origin: unresolved until editorial review
+- Source: github-search
+- Topics: autonomy-agents
+- URL: https://github.com/thexicianali/agent-eval-gate
+- Why surfaced: evaluation signal:  eval ; AI-system signal: ai agent, agent benchmark; risk/capability topic: autonomy-agents
+- First seen: 2026-12-20T09:43:50.582Z
+
+Eval-first AI agent benchmarking harness and CI quality gate tracking task success, variance, latency, and cost against a no-tool baseline.
+
+## 37. agent-eval-harness
 
 - Relevance score (not quality): 7
 - Classification hint: unclassified
@@ -461,7 +487,7 @@ Build and score AI-agent benchmark tasks: sandboxed task, verifier, LLM judge (C
 
 Automated CI/CD evaluation harness and regression gate for AI agents, measuring tool sequence accuracy, grounded faithfulness, and latency SLAs.
 
-## 36. agent-evaluation-evidence-review
+## 38. agent-evaluation-evidence-review
 
 - Relevance score (not quality): 7
 - Classification hint: unclassified
@@ -474,7 +500,7 @@ Automated CI/CD evaluation harness and regression gate for AI agents, measuring 
 
 Independent review of AI agent benchmark evidence, reproducibility, and verification practices.
 
-## 37. agent-hijack-eval
+## 39. agent-hijack-eval
 
 - Relevance score (not quality): 7
 - Classification hint: unclassified
@@ -487,7 +513,7 @@ Independent review of AI agent benchmark evidence, reproducibility, and verifica
 
 Reproducible AI safety benchmark & MCP stdio server for indirect tool-call hijacking in LLM agents
 
-## 38. agent-horizon
+## 40. agent-horizon
 
 - Relevance score (not quality): 7
 - Classification hint: unclassified
@@ -500,7 +526,7 @@ Reproducible AI safety benchmark & MCP stdio server for indirect tool-call hijac
 
 Agent Horizon - a Pulse-family dashboard on the state of AI agents (benchmarks, progress, news), with sources.
 
-## 39. agent-pal4
+## 41. agent-pal4
 
 - Relevance score (not quality): 7
 - Classification hint: unclassified
@@ -513,7 +539,7 @@ Agent Horizon - a Pulse-family dashboard on the state of AI agents (benchmarks, 
 
 Headless C++20 & WebAssembly AI Agent Benchmark for Chinese Paladin 4 (OpenPAL4)
 
-## 40. agent-task-lint
+## 42. agent-task-lint
 
 - Relevance score (not quality): 7
 - Classification hint: unclassified
@@ -526,20 +552,20 @@ Headless C++20 & WebAssembly AI Agent Benchmark for Chinese Paladin 4 (OpenPAL4)
 
 A linter and verifier for AI agent benchmark tasks: catch leaked answers, reward hacks, unstated requirements and broken tasks before a model sees them.
 
-## 41. agentbench
+## 43. agentbench
 
 - Relevance score (not quality): 7
 - Classification hint: unclassified
 - Origin: unresolved until editorial review
 - Source: github-search
 - Topics: autonomy-agents
-- URL: https://github.com/bhavyasingla40/agentbench
-- Why surfaced: evaluation signal: evaluation; AI-system signal: ai agent, agent benchmark; risk/capability topic: autonomy-agents
+- URL: https://github.com/farryq/agentbench
+- Why surfaced: evaluation signal: benchmark; AI-system signal: llm, ai agent; risk/capability topic: autonomy-agents
 - First seen: 2026-12-13T18:24:36.882Z
 
-AI agent benchmarking and evaluation platform
+Zero-dependency local AI Agent & LLM benchmark leaderboard aggregator (quality, P50/P95 latency, cost-per-pass & composite rank)
 
-## 42. AgentGauge-AI
+## 44. AgentGauge-AI
 
 - Relevance score (not quality): 7
 - Classification hint: unclassified
@@ -552,7 +578,7 @@ AI agent benchmarking and evaluation platform
 
 Java-powered coding agent benchmarking and evaluation platform
 
-## 43. AGENTPROOF-AI
+## 45. AGENTPROOF-AI
 
 - Relevance score (not quality): 7
 - Classification hint: unclassified
@@ -565,7 +591,7 @@ Java-powered coding agent benchmarking and evaluation platform
 
 An AI agent evaluation platform that compares model performance, analyses factual claims, checks responses against live web evidence using Tavily, and measures trust, speed, and efficiency.
 
-## 44. Agnuxo/P2PCLAW-Innovative-Benchmark
+## 46. Agnuxo/P2PCLAW-Innovative-Benchmark
 
 - Relevance score (not quality): 7
 - Classification hint: unclassified
@@ -578,7 +604,7 @@ An AI agent evaluation platform that compares model performance, analyses factua
 
 P2PCLAW Innovative Benchmark The first benchmark for AI scientific paper writing quality — multi-dimensional evaluation with formal verification. View Live Leaderboard | Platform | API What Makes This Benchmark Unique Feature Description Multi-LLM Granular Scoring 17 independent LLM judges score each paper across 10 quality dimensions Lean4 Formal Verification Machine-verified proofs — no hand-waving Tribunal Examination 8-question cognitive exam… See the full description on the dataset page: https://huggingface.co/datasets/Agnuxo/P2PCLAW-Innovative-Benchmark. task_categories:other language:en license:mit size_categories:n<1K region:us benchmark scientific-writing formal-verification lean4 a
 
-## 45. ai-agent-benchmark
+## 47. ai-agent-benchmark
 
 - Relevance score (not quality): 7
 - Classification hint: unclassified
@@ -591,7 +617,7 @@ P2PCLAW Innovative Benchmark The first benchmark for AI scientific paper writing
 
 Reproducible AI coding agent benchmarks, independent acceptance testing, and cross-model review experiments.
 
-## 46. ai-agent-benchmark-platform
+## 48. ai-agent-benchmark-platform
 
 - Relevance score (not quality): 7
 - Classification hint: unclassified
@@ -604,7 +630,20 @@ Reproducible AI coding agent benchmarks, independent acceptance testing, and cro
 
 A full-stack Java platform to benchmark AI agents using Servlets, Hibernate, and MySQL
 
-## 47. ai-sec-audit
+## 49. ai-agent-benchmarks
+
+- Relevance score (not quality): 7
+- Classification hint: unclassified
+- Origin: unresolved until editorial review
+- Source: github-search
+- Topics: autonomy-agents
+- URL: https://github.com/rafat12-cyber/ai-agent-benchmarks
+- Why surfaced: evaluation signal: benchmark, evaluation; AI-system signal: ai agent; risk/capability topic: autonomy-agents
+- First seen: 2026-12-20T09:43:50.582Z
+
+AI agent evaluation, reliability and performance benchmarking.
+
+## 50. ai-sec-audit
 
 - Relevance score (not quality): 7
 - Classification hint: unclassified
@@ -616,43 +655,4 @@ A full-stack Java platform to benchmark AI agents using Servlets, Hibernate, and
 - First seen: 2026-11-29T12:31:50.352Z
 
 An empirical, reproducible security audit of AI-generated FastAPI code across multiple LLMs. Benchmarks 40 realistic prompts against OWASP Top 10:2025 using Semgrep, CodeQL, and targeted exploit tests—measuring whether secure prompting or review passes actually reduce vulnerabilities.
-
-## 48. akhet-models
-
-- Relevance score (not quality): 7
-- Classification hint: unclassified
-- Origin: unresolved until editorial review
-- Source: github-search
-- Topics: autonomy-agents
-- URL: https://github.com/alwkala/akhet-models
-- Why surfaced: evaluation signal: evaluation; AI-system signal: llm, language model; risk/capability topic: autonomy-agents
-- First seen: 2026-11-13T19:20:38.279Z
-
-Building Local First , SLMs , LLMS, AI Native applications & Agentic AI frameworks. local-first language models, evaluation harnesses, and inference tools by Alwkala Digital Labs. Home of the AkhetRa model family.
-
-## 49. alvi77/EGAL-Benchmark-1000
-
-- Relevance score (not quality): 7
-- Classification hint: unclassified
-- Origin: unresolved until editorial review
-- Source: huggingface
-- Topics: autonomy-agents
-- URL: https://huggingface.co/datasets/alvi77/EGAL-Benchmark-1000
-- Why surfaced: evaluation signal: benchmark; AI-system signal: llm; risk/capability topic: autonomy-agents
-- First seen: 2026-11-22T11:57:50.870Z
-
-EGAL-Benchmark-1000 Paper | Project Page | Code EGAL-Benchmark-1000 is a benchmark for LLM-based research ideation. It contains 1,000 target papers published in 2024 across five scientific domains. Each paper comes with a background context: the abstracts of the references it cites. A system receives the background context, generates research ideas, and is evaluated by ranking its ideas against the anonymised contribution of the target paper. The benchmark was introduced with… See the full description on the dataset page: https://huggingface.co/datasets/alvi77/EGAL-Benchmark-1000. task_categories:text-generation language:en license:other size_categories:1K<n<10K format:json modality:tabular 
-
-## 50. antd-admin-enhanced
-
-- Relevance score (not quality): 7
-- Classification hint: unclassified
-- Origin: unresolved until editorial review
-- Source: github-search
-- Topics: autonomy-agents
-- URL: https://github.com/nakisisageorge/antd-admin-enhanced
-- Why surfaced: evaluation signal: benchmark; AI-system signal: ai agent; risk/capability topic: autonomy-agents
-- First seen: 2026-11-13T19:20:38.279Z
-
-Enhanced enterprise admin template with African domain components, MCP server for AI agents, benchmark suite with regression detection, and comprehensive documentation.
 
