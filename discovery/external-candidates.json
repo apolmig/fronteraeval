@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "checked_at": "2026-12-20T09:43:50.582Z",
+  "checked_at": "2026-12-27T10:41:28.811Z",
   "window_days": 21,
   "min_score": 6,
   "coverage": "partial",
@@ -10,7 +10,7 @@
       "name": "github-search:\"llm benchmark\" in:name,description,readme",
       "status": "partial",
       "items": 50,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 50,
       "note": "Results capped; source coverage is partial."
     },
@@ -18,186 +18,186 @@
       "name": "github-search:\"ai agent benchmark\" in:name,description,readme",
       "status": "partial",
       "items": 50,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 50,
       "note": "Results capped; source coverage is partial."
     },
     {
       "name": "github-search:\"ai safety benchmark\" in:name,description,readme",
       "status": "ok",
-      "items": 19,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 17,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 50
     },
     {
       "name": "github-search:\"frontier model evaluation\" in:name,description,readme",
       "status": "ok",
-      "items": 11,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 15,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 50
     },
     {
       "name": "github-search:\"language model evaluation\" in:name,description",
       "status": "ok",
-      "items": 13,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 14,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 50
     },
     {
       "name": "official-github:ukgovernmentbeis",
       "status": "ok",
-      "items": 11,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 10,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100
     },
     {
       "name": "official-github:metr",
       "status": "ok",
       "items": 9,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100
     },
     {
       "name": "official-github:openai",
       "status": "partial",
-      "items": 81,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 79,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100,
       "note": "Results capped; source coverage is partial."
     },
     {
       "name": "official-github:anthropics",
       "status": "partial",
-      "items": 76,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 72,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100,
       "note": "Results capped; source coverage is partial."
     },
     {
       "name": "official-github:google-deepmind",
       "status": "partial",
-      "items": 90,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 97,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100,
       "note": "Results capped; source coverage is partial."
     },
     {
       "name": "official-github:mlcommons",
       "status": "ok",
-      "items": 28,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 22,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100
     },
     {
       "name": "official-github:centerforaisafety",
       "status": "ok",
-      "items": 15,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 11,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100
     },
     {
       "name": "official-github:stanford-crfm",
       "status": "ok",
-      "items": 2,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 1,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100
     },
     {
       "name": "official-github:sierra-research",
       "status": "ok",
       "items": 3,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100
     },
     {
       "name": "official-github:laude-institute",
       "status": "ok",
       "items": 2,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100
     },
     {
       "name": "official-github:servicenow",
       "status": "ok",
-      "items": 34,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 28,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100
     },
     {
       "name": "official-github:epoch-research",
       "status": "ok",
-      "items": 12,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 10,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100
     },
     {
       "name": "official-github:arcprize",
       "status": "ok",
-      "items": 5,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 6,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100
     },
     {
       "name": "official-github:grayswanai",
       "status": "ok",
-      "items": 10,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 3,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100
     },
     {
       "name": "official-github:meta-llama",
       "status": "ok",
       "items": 6,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100
     },
     {
       "name": "official-github:eleutherai",
       "status": "ok",
-      "items": 24,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 23,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100
     },
     {
       "name": "official-github:alignmentresearch",
       "status": "ok",
-      "items": 6,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 5,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100
     },
     {
       "name": "official-github:farai",
       "status": "ok",
       "items": 0,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100
     },
     {
       "name": "official-github:farama-foundation",
       "status": "ok",
-      "items": 24,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 25,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100
     },
     {
       "name": "official-github:thu-coai",
       "status": "ok",
-      "items": 15,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 14,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100
     },
     {
       "name": "official-github:hkust-nlp",
       "status": "ok",
-      "items": 11,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 10,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100
     },
     {
       "name": "arxiv",
       "status": "partial",
-      "items": 17,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "items": 14,
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100,
       "note": "Results capped; source coverage is partial."
     },
@@ -205,7 +205,7 @@
       "name": "huggingface",
       "status": "partial",
       "items": 100,
-      "checked_at": "2026-12-20T09:43:50.582Z",
+      "checked_at": "2026-12-27T10:41:28.811Z",
       "limit": 100,
       "note": "Results capped; source coverage is partial."
     }
@@ -268,7 +268,7 @@
       ],
       "family": null,
       "published_at": "2021-11-29T08:53:17Z",
-      "updated_at": "2026-12-18T04:15:14Z",
+      "updated_at": "2026-12-26T05:16:45Z",
       "score": 11,
       "reasons": [
         "evaluation signal: evaluation",
@@ -288,7 +288,7 @@
       "id": "14e47294ff85fbc7",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-11-13T19:20:38.279Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
       "discovery_sources": [
         "GitHub: stanford-crfm"
       ]
@@ -353,7 +353,7 @@
       ],
       "family": null,
       "published_at": "2023-04-18T14:10:26Z",
-      "updated_at": "2026-12-18T05:49:03Z",
+      "updated_at": "2026-12-23T02:29:33Z",
       "score": 11,
       "reasons": [
         "evaluation signal: evaluating",
@@ -374,7 +374,7 @@
       "id": "62d04ae46ff09aef",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-11-13T19:20:38.279Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
       "discovery_sources": [
         "GitHub: thu-coai"
       ]
@@ -697,7 +697,7 @@
       ],
       "family": null,
       "published_at": "2023-05-12T03:08:24Z",
-      "updated_at": "2026-12-17T13:36:07Z",
+      "updated_at": "2026-12-24T10:53:13Z",
       "score": 9,
       "reasons": [
         "evaluation signal: evaluation,  eval ",
@@ -716,7 +716,7 @@
       "id": "db8c830670155e10",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-11-13T19:20:38.279Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
       "discovery_sources": [
         "GitHub: hkust-nlp"
       ]
@@ -811,7 +811,7 @@
       ],
       "family": null,
       "published_at": "2023-01-23T20:51:04Z",
-      "updated_at": "2026-12-20T07:11:57Z",
+      "updated_at": "2026-12-27T05:23:10Z",
       "score": 9,
       "reasons": [
         "evaluation signal: benchmark, evaluating",
@@ -831,7 +831,7 @@
       "id": "49b1f862554d23d1",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-11-13T19:20:38.279Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
       "discovery_sources": [
         "GitHub: anthropics",
         "GitHub: openai"
@@ -854,7 +854,7 @@
       ],
       "family": null,
       "published_at": "2026-10-30T00:44:55Z",
-      "updated_at": "2026-12-19T15:30:06Z",
+      "updated_at": "2026-12-27T09:40:03Z",
       "score": 9,
       "reasons": [
         "evaluation signal: benchmark, evaluation",
@@ -873,7 +873,7 @@
       "id": "e932065502cc7bf6",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-11-13T19:20:38.279Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
       "discovery_sources": [
         "GitHub: google-deepmind"
       ]
@@ -1102,7 +1102,7 @@
       "id": "df6092d1dcb4b60d",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-11-13T19:20:38.279Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
       "discovery_sources": [
         "GitHub: mlcommons"
       ]
@@ -1331,6 +1331,43 @@
       "first_seen_at": "2026-11-13T19:20:38.279Z",
       "last_seen_at": "2026-11-13T19:22:07.567Z",
       "filter_reason": "Current source metadata does not meet discovery relevance criteria."
+    },
+    {
+      "title": "AgentFS: Rethinking MicroVM Sandbox Filesystems for Stateful AI Agents",
+      "canonical_url": "https://arxiv.org/abs/2612.33321",
+      "source_type": "arxiv",
+      "source_name": "arXiv",
+      "source_owner": null,
+      "origin_status": "unresolved",
+      "summary": "Stateful AI-agent workloads repeatedly create, branch, checkpoint, and restore MicroVM sandboxes. Unlike long-lived services, they combine high-concurrency OCI admission with frequent small state changes and live rollback of coupled process and filesystem state. The same environment crosses four representations: OCI layers for admission, a guest filesystem for execution, a delta for checkpointing, and a VM or sandbox snapshot for recovery. Existing stacks optimize these stages independently, so crossing a boundary can lose coupled state or repeatedly materialize and serialize it. We present AgentFS, a host-userspace sandbox filesystem for unmodified KVM MicroVMs. AgentFS decouples a shared, ",
+      "repository_url": null,
+      "paper_url": "https://arxiv.org/abs/2612.33321",
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-14T02:14:50Z",
+      "updated_at": "2026-12-14T02:14:50Z",
+      "score": 8,
+      "reasons": [
+        "evaluation signal: benchmark",
+        "AI-system signal: ai agent, agent benchmark",
+        "risk/capability topic: autonomy-agents",
+        "research-paper source"
+      ],
+      "topics": [
+        "autonomy-agents",
+        "general-capability"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "http://arxiv.org/abs/2612.33321v1",
+        "http://arxiv.org/abs/2612.33321v1"
+      ],
+      "id": "cd5b4b9798c0a3e6",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
     },
     {
       "title": "AI evaluators favor job applications written by certain AI models, independent of candidate quality",
@@ -1672,7 +1709,9 @@
       "repository_url": null,
       "paper_url": "https://arxiv.org/abs/2612.27710",
       "doi": null,
-      "aliases": [],
+      "aliases": [
+        "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks"
+      ],
       "family": null,
       "published_at": "2026-12-17T01:06:13Z",
       "updated_at": "2026-12-17T01:06:13Z",
@@ -1690,13 +1729,16 @@
       "discovery_kind": "unclassified",
       "review_status": "candidate",
       "observed_urls": [
-        "http://arxiv.org/abs/2612.27710v1",
+        "https://arxiv.org/abs/2612.27710",
         "http://arxiv.org/abs/2612.27710v1"
       ],
       "id": "2e2d388825afd3f5",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-20T09:43:50.582Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z"
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
+      "discovery_sources": [
+        "arXiv"
+      ]
     },
     {
       "title": "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
@@ -2151,7 +2193,7 @@
       "id": "6ad1a64badd11d52",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-13T18:24:36.882Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
       "discovery_sources": [
         "arXiv"
       ]
@@ -2192,7 +2234,7 @@
       "id": "fc0ee9bfd4e89bd3",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-13T18:24:36.882Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
       "discovery_sources": [
         "arXiv"
       ]
@@ -2351,6 +2393,41 @@
       "last_seen_at": "2026-12-13T18:24:36.882Z"
     },
     {
+      "title": "agent-benchmarks",
+      "canonical_url": "https://github.com/prince-sharma/agent-benchmarks",
+      "source_type": "github-search",
+      "source_name": "GitHub: Prince-sharma",
+      "source_owner": "Prince-sharma",
+      "origin_status": "unresolved",
+      "summary": "AI agent benchmarks explained end to end: how tasks and graders work, narrated videos, and runs you can replay turn by turn",
+      "repository_url": "https://github.com/prince-sharma/agent-benchmarks",
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-22T02:56:56Z",
+      "updated_at": "2026-12-24T14:39:04Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark",
+        "AI-system signal: ai agent, agent benchmark",
+        "risk/capability topic: autonomy-agents"
+      ],
+      "topics": [
+        "autonomy-agents"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://github.com/Prince-sharma/agent-benchmarks",
+        "https://github.com/Prince-sharma/agent-benchmarks"
+      ],
+      "id": "8587ceccbc1f3fc0",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
+    },
+    {
       "title": "agent-eval-gate",
       "canonical_url": "https://github.com/thexicianali/agent-eval-gate",
       "source_type": "github-search",
@@ -2499,7 +2576,7 @@
       "id": "beec35268b3f9da5",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-13T18:24:36.882Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
       "discovery_sources": [
         "GitHub: andrejpimenov122-lab"
       ]
@@ -2910,7 +2987,9 @@
       "repository_url": "https://github.com/rafat12-cyber/ai-agent-benchmarks",
       "paper_url": null,
       "doi": null,
-      "aliases": [],
+      "aliases": [
+        "ai-agent-benchmarks"
+      ],
       "family": null,
       "published_at": "2026-12-16T00:28:16Z",
       "updated_at": "2026-12-16T00:42:13Z",
@@ -2926,13 +3005,15 @@
       "discovery_kind": "unclassified",
       "review_status": "candidate",
       "observed_urls": [
-        "https://github.com/rafat12-cyber/ai-agent-benchmarks",
         "https://github.com/rafat12-cyber/ai-agent-benchmarks"
       ],
       "id": "7f7b1c50323a9e7a",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-20T09:43:50.582Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z"
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
+      "discovery_sources": [
+        "GitHub: rafat12-cyber"
+      ]
     },
     {
       "title": "Ai-performance_and_bench-marking",
@@ -3089,7 +3170,9 @@
       "repository_url": "https://github.com/explcre/ale-bio-open-problem",
       "paper_url": null,
       "doi": null,
-      "aliases": [],
+      "aliases": [
+        "ale-bio-open-problem"
+      ],
       "family": null,
       "published_at": "2026-12-15T02:06:43Z",
       "updated_at": "2026-12-20T09:31:44Z",
@@ -3106,13 +3189,15 @@
       "discovery_kind": "unclassified",
       "review_status": "candidate",
       "observed_urls": [
-        "https://github.com/explcre/ale-bio-open-problem",
         "https://github.com/explcre/ale-bio-open-problem"
       ],
       "id": "5dd572fce31acb44",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-20T09:43:50.582Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z"
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
+      "discovery_sources": [
+        "GitHub: explcre"
+      ]
     },
     {
       "title": "alvi77/EGAL-Benchmark-1000",
@@ -3260,6 +3345,41 @@
       "filter_reason": "Current source metadata does not meet discovery relevance criteria."
     },
     {
+      "title": "arielsmoliar/winnilab-agent-benchmark",
+      "canonical_url": "https://huggingface.co/datasets/arielsmoliar/winnilab-agent-benchmark",
+      "source_type": "huggingface",
+      "source_name": "Hugging Face datasets",
+      "source_owner": "arielsmoliar",
+      "origin_status": "unresolved",
+      "summary": "Winnilab Agent Benchmark · v1.3 Would you ship this change? Two agent updates eliminate five duplicate outcomes. One also blocks a permitted secure email. Can your evaluator catch an email sent after permission was revoked? Try five scoring rules or replay a camera purchase in Winnilab. Winnilab simulates tool use and checks what actually changed in the service. The 50 public cases cover shopping, reservations, refunds, email, procurement, delegated spending, team handoffs… See the full description on the dataset page: https://huggingface.co/datasets/arielsmoliar/winnilab-agent-benchmark. language:en license:apache-2.0 size_categories:n<1K format:json modality:tabular modality:text library:d",
+      "repository_url": null,
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-26T14:38:35.000Z",
+      "updated_at": "2026-12-26T16:03:58.000Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark, evaluation",
+        "AI-system signal: agent benchmark",
+        "risk/capability topic: autonomy-agents, evaluation-integrity"
+      ],
+      "topics": [
+        "autonomy-agents",
+        "evaluation-integrity"
+      ],
+      "discovery_kind": "possible-new-version",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://huggingface.co/datasets/arielsmoliar/winnilab-agent-benchmark"
+      ],
+      "id": "4547b3192f6bc229",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
+    },
+    {
       "title": "artin_code",
       "canonical_url": "https://github.com/epoch-research/artin_code",
       "source_type": "official-github",
@@ -3399,6 +3519,41 @@
       "related_catalogue_ids": [],
       "first_seen_at": "2026-11-29T12:31:50.352Z",
       "last_seen_at": "2026-11-29T12:31:50.352Z"
+    },
+    {
+      "title": "awesome-agent-evals",
+      "canonical_url": "https://github.com/serennity007/awesome-agent-evals",
+      "source_type": "github-search",
+      "source_name": "GitHub: Serennity007",
+      "source_owner": "Serennity007",
+      "origin_status": "unresolved",
+      "summary": "Bilingual guide to LLM agent benchmarks, evaluation frameworks and observability tools. 41 entries, live link checks, 9 tests.",
+      "repository_url": "https://github.com/serennity007/awesome-agent-evals",
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-26T09:21:32Z",
+      "updated_at": "2026-12-26T11:46:17Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark, evaluation",
+        "AI-system signal: llm, agent benchmark",
+        "risk/capability topic: autonomy-agents"
+      ],
+      "topics": [
+        "autonomy-agents"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://github.com/Serennity007/awesome-agent-evals",
+        "https://github.com/Serennity007/awesome-agent-evals"
+      ],
+      "id": "b9c6474ad18e4f11",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
     },
     {
       "title": "awesome-ai-benchmarks",
@@ -3541,6 +3696,41 @@
       "last_seen_at": "2026-11-29T12:31:50.352Z"
     },
     {
+      "title": "benchvet",
+      "canonical_url": "https://github.com/adarshtiwarikrai/benchvet",
+      "source_type": "github-search",
+      "source_name": "GitHub: Adarshtiwarikrai",
+      "source_owner": "Adarshtiwarikrai",
+      "origin_status": "unresolved",
+      "summary": "Linter for AI-agent benchmark tasks: 27 rules, SARIF/JUnit/GitHub reports, near-duplicate task detection",
+      "repository_url": "https://github.com/adarshtiwarikrai/benchvet",
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-24T11:00:11Z",
+      "updated_at": "2026-12-24T11:00:30Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark",
+        "AI-system signal: agent benchmark",
+        "risk/capability topic: autonomy-agents"
+      ],
+      "topics": [
+        "autonomy-agents"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://github.com/Adarshtiwarikrai/benchvet",
+        "https://github.com/Adarshtiwarikrai/benchvet"
+      ],
+      "id": "3065bd49bffeadd8",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
+    },
+    {
       "title": "BeyondNaturalnessProbe",
       "canonical_url": "https://github.com/servicenow/beyondnaturalnessprobe",
       "source_type": "official-github",
@@ -3575,6 +3765,41 @@
       "first_seen_at": "2026-11-13T19:20:38.279Z",
       "last_seen_at": "2026-11-13T19:22:07.567Z",
       "filter_reason": "Current source metadata does not meet discovery relevance criteria."
+    },
+    {
+      "title": "bigberty/citadelle-benchmark",
+      "canonical_url": "https://huggingface.co/datasets/bigberty/citadelle-benchmark",
+      "source_type": "huggingface",
+      "source_name": "Hugging Face datasets",
+      "source_owner": "bigberty",
+      "origin_status": "unresolved",
+      "summary": "Citadelle Benchmark What can an AI agent build in Blender from a place name and a single prompt? The task asks for the Citadelle Henry in northern Haiti, including its mountaintop. Explore the benchmark · Source and runner · Research on haiti.la What is available This release contains the Citadelle evaluation prompt and the model roster. The roster describes the study design. No model outputs, scores or session traces are included. Each row contains the subject ID… See the full description on the dataset page: https://huggingface.co/datasets/bigberty/citadelle-benchmark. language:en license:cc-by-4.0 size_categories:n<1K format:json modality:text library:datasets library:pandas library:polar",
+      "repository_url": null,
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-17T10:45:55.000Z",
+      "updated_at": "2026-12-26T19:16:14.000Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark, evaluation",
+        "AI-system signal: ai agent",
+        "risk/capability topic: autonomy-agents"
+      ],
+      "topics": [
+        "autonomy-agents",
+        "general-capability"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://huggingface.co/datasets/bigberty/citadelle-benchmark"
+      ],
+      "id": "c7306db134e63c85",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
     },
     {
       "title": "biocrust-benchmark-data",
@@ -3649,6 +3874,75 @@
       "related_catalogue_ids": [],
       "first_seen_at": "2026-11-29T12:31:50.352Z",
       "last_seen_at": "2026-11-29T12:31:50.352Z"
+    },
+    {
+      "title": "booksbench",
+      "canonical_url": "https://github.com/gant-street/booksbench",
+      "source_type": "github-search",
+      "source_name": "GitHub: Gant-Street",
+      "source_owner": "Gant-Street",
+      "origin_status": "unresolved",
+      "summary": "BooksBench: Penny-exact full-year US GAAP bookkeeping benchmark for AI agents (Harbor L1 public split, MIT harness, CC BY 4.0 results)",
+      "repository_url": "https://github.com/gant-street/booksbench",
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-24T17:16:16Z",
+      "updated_at": "2026-12-25T08:49:54Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark",
+        "AI-system signal: ai agent",
+        "risk/capability topic: autonomy-agents"
+      ],
+      "topics": [
+        "autonomy-agents"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://github.com/Gant-Street/booksbench",
+        "https://github.com/Gant-Street/booksbench"
+      ],
+      "id": "b36cb40d3933bc18",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
+    },
+    {
+      "title": "camcue/ai-interview-assistant-benchmark-2026-12",
+      "canonical_url": "https://huggingface.co/datasets/camcue/ai-interview-assistant-benchmark-2026-12",
+      "source_type": "huggingface",
+      "source_name": "Hugging Face datasets",
+      "source_owner": "camcue",
+      "origin_status": "unresolved",
+      "summary": "AI interview assistant benchmark, December 2026 Four AI interview assistants, CamCue, LockedIn AI, CoPilot Interview, and Linkjob AI, answered the same 18 spoken interview questions on December 25, 2026. Run by CamCue. CamCue had the highest answer quality, 4.54 out of 5, and the fewest errors in recognizing the questions, 2.7% of words. LockedIn AI was the fastest. Measure CamCue 2.3.0 LockedIn AI 2.0.7 CoPilot Interview 1.3.21 Linkjob AI 0.6.9 Answer quality, out of… See the full description on the dataset page: https://huggingface.co/datasets/camcue/ai-interview-assistant-benchmark-2026-12. language:en license:cc-by-nd-4.0 size_categories:n<1K format:csv modality:tabular modality:text lib",
+      "repository_url": null,
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-26T08:22:28.000Z",
+      "updated_at": "2026-12-26T08:25:11.000Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark",
+        "AI-system signal: llm",
+        "risk/capability topic: evaluation-integrity"
+      ],
+      "topics": [
+        "evaluation-integrity"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://huggingface.co/datasets/camcue/ai-interview-assistant-benchmark-2026-12"
+      ],
+      "id": "6a93d1f36c4e3000",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
     },
     {
       "title": "CheezOne/toxicity-benchmark-chinese-japanese-korean",
@@ -4055,7 +4349,7 @@
       ],
       "family": null,
       "published_at": "2026-10-22T06:20:36.000Z",
-      "updated_at": "2026-12-20T03:20:46.000Z",
+      "updated_at": "2026-12-27T00:20:08.000Z",
       "score": 7,
       "reasons": [
         "evaluation signal: benchmark, evaluation",
@@ -4074,7 +4368,7 @@
       "id": "eccdfb9c14f8e795",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-11-13T19:20:38.279Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
       "discovery_sources": [
         "Hugging Face datasets"
       ]
@@ -4114,6 +4408,41 @@
       "first_seen_at": "2026-11-13T19:20:38.279Z",
       "last_seen_at": "2026-11-13T19:22:07.567Z",
       "filter_reason": "Current source metadata does not meet discovery relevance criteria."
+    },
+    {
+      "title": "csc-architecture/agent-cost-guardrail-benchmark",
+      "canonical_url": "https://huggingface.co/datasets/csc-architecture/agent-cost-guardrail-benchmark",
+      "source_type": "huggingface",
+      "source_name": "Hugging Face datasets",
+      "source_owner": "csc-architecture",
+      "origin_status": "unresolved",
+      "summary": "agent-cost-guardrail-benchmark Benchmark dataset for evaluating deterministic circuit-breaker and cost-cutoff gates before LLM tool-call execution or autonomous M2M settlements. What this evaluates Budget Overrun Detection (BUDGET_EXCEEDED): Stops execution when budget_spent + estimated_cost > budget_limit. Infinite Loop Detection (LOOP_DETECTED): Trips when identical tool-call hashes repeat 3+ times in recent history. Unsafe Argument Screening (UNSAFE_ARG_*):… See the full description on the dataset page: https://huggingface.co/datasets/csc-architecture/agent-cost-guardrail-benchmark. task_categories:text-classification license:apache-2.0 size_categories:n<1K format:json modality:tabular mo",
+      "repository_url": null,
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-26T12:53:23.000Z",
+      "updated_at": "2026-12-26T12:58:01.000Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark, evaluating",
+        "AI-system signal: llm",
+        "risk/capability topic: autonomy-agents, safeguards"
+      ],
+      "topics": [
+        "autonomy-agents",
+        "safeguards"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://huggingface.co/datasets/csc-architecture/agent-cost-guardrail-benchmark"
+      ],
+      "id": "8417c0a5bf4d9738",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
     },
     {
       "title": "daily-hub",
@@ -4264,6 +4593,41 @@
       "discovery_sources": [
         "GitHub: olatunji-ogundiran"
       ]
+    },
+    {
+      "title": "EdgeVideo-VentunoQ",
+      "canonical_url": "https://github.com/huyducnguyen0/edgevideo-ventunoq",
+      "source_type": "github-search",
+      "source_name": "GitHub: huyducnguyen0",
+      "source_owner": "huyducnguyen0",
+      "origin_status": "unresolved",
+      "summary": "Video event captioning on VENTUNO Q with motion-aware sampling, a local evidence timeline and 108 vision-language model evaluations.",
+      "repository_url": "https://github.com/huyducnguyen0/edgevideo-ventunoq",
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-27T03:16:08Z",
+      "updated_at": "2026-12-27T03:16:19Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: evaluation",
+        "AI-system signal: language model, model evaluation",
+        "risk/capability topic: multimodal"
+      ],
+      "topics": [
+        "multimodal"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://github.com/huyducnguyen0/EdgeVideo-VentunoQ",
+        "https://github.com/huyducnguyen0/EdgeVideo-VentunoQ"
+      ],
+      "id": "afcab43f80c0b5ca",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
     },
     {
       "title": "Elfsong/musicai-background-music-audio-llm-benchmark",
@@ -4484,6 +4848,42 @@
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-13T18:24:36.882Z",
       "last_seen_at": "2026-12-13T18:24:36.882Z"
+    },
+    {
+      "title": "evalrank",
+      "canonical_url": "https://github.com/farryq/evalrank",
+      "source_type": "github-search",
+      "source_name": "GitHub: farryq",
+      "source_owner": "farryq",
+      "origin_status": "unresolved",
+      "summary": "Zero-dependency pairwise LLM/Agent eval ranker — computes Elo ratings, win/loss/tie matrix, category leaderboards & --min-win-rate CI regression gates from JSONL judge logs.",
+      "repository_url": "https://github.com/farryq/evalrank",
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-20T16:34:30Z",
+      "updated_at": "2026-12-20T16:52:00Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal:  eval ",
+        "AI-system signal: llm",
+        "risk/capability topic: autonomy-agents, evaluation-integrity"
+      ],
+      "topics": [
+        "autonomy-agents",
+        "evaluation-integrity"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://github.com/farryq/evalrank",
+        "https://github.com/farryq/evalrank"
+      ],
+      "id": "643afbcffbeb4fbd",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
     },
     {
       "title": "fairmeasure",
@@ -4971,7 +5371,9 @@
       "repository_url": "https://github.com/dylantlwu/hodlkid",
       "paper_url": null,
       "doi": null,
-      "aliases": [],
+      "aliases": [
+        "hodlkid"
+      ],
       "family": null,
       "published_at": "2026-12-19T15:21:50Z",
       "updated_at": "2026-12-19T15:22:09Z",
@@ -4987,13 +5389,15 @@
       "discovery_kind": "unclassified",
       "review_status": "candidate",
       "observed_urls": [
-        "https://github.com/dylantlwu/hodlkid",
         "https://github.com/dylantlwu/hodlkid"
       ],
       "id": "8ee78765ba6971cf",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-20T09:43:50.582Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z"
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
+      "discovery_sources": [
+        "GitHub: dylantlwu"
+      ]
     },
     {
       "title": "image-leak-scan",
@@ -5006,7 +5410,9 @@
       "repository_url": "https://github.com/anas0099/image-leak-scan",
       "paper_url": null,
       "doi": null,
-      "aliases": [],
+      "aliases": [
+        "image-leak-scan"
+      ],
       "family": null,
       "published_at": "2026-12-14T08:40:13Z",
       "updated_at": "2026-12-14T08:40:23Z",
@@ -5022,13 +5428,15 @@
       "discovery_kind": "unclassified",
       "review_status": "candidate",
       "observed_urls": [
-        "https://github.com/anas0099/image-leak-scan",
         "https://github.com/anas0099/image-leak-scan"
       ],
       "id": "528d7cccc5511f98",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-20T09:43:50.582Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z"
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
+      "discovery_sources": [
+        "GitHub: anas0099"
+      ]
     },
     {
       "title": "inference",
@@ -5065,6 +5473,41 @@
       "first_seen_at": "2026-11-13T19:20:38.279Z",
       "last_seen_at": "2026-11-13T19:22:07.567Z",
       "filter_reason": "Current source metadata does not meet discovery relevance criteria."
+    },
+    {
+      "title": "infrasec-bench",
+      "canonical_url": "https://github.com/ekeminithompson/infrasec-bench",
+      "source_type": "github-search",
+      "source_name": "GitHub: EkeminiThompson",
+      "source_owner": "EkeminiThompson",
+      "origin_status": "unresolved",
+      "summary": "Production-ready AI Agent Benchmark for Critical Infrastructure Security — Stage 3 Testing (VergelAI)",
+      "repository_url": "https://github.com/ekeminithompson/infrasec-bench",
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-20T23:51:37Z",
+      "updated_at": "2026-12-25T02:44:13Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark",
+        "AI-system signal: ai agent, agent benchmark",
+        "risk/capability topic: autonomy-agents"
+      ],
+      "topics": [
+        "autonomy-agents"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://github.com/EkeminiThompson/infrasec-bench",
+        "https://github.com/EkeminiThompson/infrasec-bench"
+      ],
+      "id": "5a3d1f1668a70bac",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
     },
     {
       "title": "inspect_evals",
@@ -5255,7 +5698,7 @@
       "source_name": "Hugging Face datasets",
       "source_owner": "ktwu01",
       "origin_status": "unresolved",
-      "summary": "Benchmark Radar: AI Benchmarks and Evaluation Scores Find AI benchmarks for LLMs, agents, and multimodal models. Benchmark Radar brings benchmark metadata, reported model scores, and daily discoveries together, with links to original sources where available. Search benchmarks or load the four dataset subsets below. Overview Benchmark Radar is a living database and search engine for AI benchmarks and evaluation, described in the technical report… See the full description on the dataset page: https://huggingface.co/datasets/ktwu01/benchmark-radar. task_categories:text-generation task_categories:question-answering task_categories:tabular-classification language:en language:zh license:mit size_c",
+      "summary": "Benchmark Radar: AI Benchmarks and Evaluation Scores Find AI benchmarks for LLMs, agents, and multimodal models. Benchmark Radar brings benchmark metadata, reported model scores, and daily discoveries together, with links to original sources where available. Search benchmarks or load the four dataset subsets below. Overview Benchmark Radar is a living database and search engine for AI benchmarks and evaluation, described in the technical report… See the full description on the dataset page: https://huggingface.co/datasets/ktwu01/benchmark-radar. task_categories:text-generation task_categories:question-answering task_categories:tabular-classification language:en language:zh license:other size",
       "repository_url": null,
       "paper_url": null,
       "doi": null,
@@ -5264,7 +5707,7 @@
       ],
       "family": null,
       "published_at": "2026-09-16T06:40:40.000Z",
-      "updated_at": "2026-12-19T11:16:26.000Z",
+      "updated_at": "2026-12-27T00:27:01.000Z",
       "score": 7,
       "reasons": [
         "evaluation signal: benchmark, evaluation",
@@ -5283,7 +5726,7 @@
       "id": "58b2e0db55d0a52c",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-11-13T19:20:38.279Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
       "discovery_sources": [
         "Hugging Face datasets"
       ]
@@ -5299,7 +5742,9 @@
       "repository_url": "https://github.com/lanfanghai/lanfanghai",
       "paper_url": null,
       "doi": null,
-      "aliases": [],
+      "aliases": [
+        "lanfangHai"
+      ],
       "family": null,
       "published_at": "2026-12-17T23:42:53Z",
       "updated_at": "2026-12-17T23:42:55Z",
@@ -5315,13 +5760,16 @@
       "discovery_kind": "unclassified",
       "review_status": "candidate",
       "observed_urls": [
-        "https://github.com/lanfangHai/lanfangHai",
+        "https://github.com/lanfanghai/lanfanghai",
         "https://github.com/lanfangHai/lanfangHai"
       ],
       "id": "d7636299851231e2",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-20T09:43:50.582Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z"
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
+      "discovery_sources": [
+        "GitHub: lanfangHai"
+      ]
     },
     {
       "title": "LexDye/definition-benchmark",
@@ -5471,6 +5919,41 @@
       "last_seen_at": "2026-11-29T12:31:50.352Z"
     },
     {
+      "title": "mac-mini-ai-lab",
+      "canonical_url": "https://github.com/lyakov/mac-mini-ai-lab",
+      "source_type": "github-search",
+      "source_name": "GitHub: lyakov",
+      "source_owner": "lyakov",
+      "origin_status": "unresolved",
+      "summary": "Local AI research on Apple Silicon Mac mini M6. Reproducible LLM benchmarks, document processing, RAG, AI agents and practical workflows, with comparative research against TrashCan AI.",
+      "repository_url": "https://github.com/lyakov/mac-mini-ai-lab",
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-22T00:53:23Z",
+      "updated_at": "2026-12-22T00:55:57Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark",
+        "AI-system signal: llm, ai agent",
+        "risk/capability topic: autonomy-agents"
+      ],
+      "topics": [
+        "autonomy-agents"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://github.com/lyakov/mac-mini-ai-lab",
+        "https://github.com/lyakov/mac-mini-ai-lab"
+      ],
+      "id": "8d73330d7f217c4f",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
+    },
+    {
       "title": "MandateAgentGovernance",
       "canonical_url": "https://github.com/papersc/mandateagentgovernance",
       "source_type": "github-search",
@@ -5521,7 +6004,7 @@
       ],
       "family": null,
       "published_at": "2026-10-01T23:22:21.000Z",
-      "updated_at": "2026-12-19T10:52:08.000Z",
+      "updated_at": "2026-12-26T15:26:17.000Z",
       "score": 7,
       "reasons": [
         "evaluation signal: benchmark, evaluation",
@@ -5540,7 +6023,7 @@
       "id": "d531a73ccf498985",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-13T18:24:36.882Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
       "discovery_sources": [
         "Hugging Face datasets"
       ]
@@ -5659,6 +6142,42 @@
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-20T09:43:50.582Z",
       "last_seen_at": "2026-12-20T09:43:50.582Z"
+    },
+    {
+      "title": "medical-llm-safety-benchmark",
+      "canonical_url": "https://github.com/pratibh10/medical-llm-safety-benchmark",
+      "source_type": "github-search",
+      "source_name": "GitHub: Pratibh10",
+      "source_owner": "Pratibh10",
+      "origin_status": "unresolved",
+      "summary": "Medical AI safety benchmark: 8 LLMs tested with 1,000 adversarial prompts, plus chest X-ray and vision-language robustness experiments",
+      "repository_url": "https://github.com/pratibh10/medical-llm-safety-benchmark",
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-22T18:23:20Z",
+      "updated_at": "2026-12-24T07:50:31Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark",
+        "AI-system signal: llm",
+        "risk/capability topic: safeguards, multimodal"
+      ],
+      "topics": [
+        "safeguards",
+        "multimodal"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://github.com/Pratibh10/medical-llm-safety-benchmark",
+        "https://github.com/Pratibh10/medical-llm-safety-benchmark"
+      ],
+      "id": "fc1d59bb97cb8948",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
     },
     {
       "title": "Metaworld",
@@ -6065,7 +6584,7 @@
       "source_name": "Hugging Face datasets",
       "source_owner": "Network72",
       "origin_status": "unresolved",
-      "summary": "POGA PRO — 2026 Global AI Automation & Lead-Response Benchmarks Auto-synced official benchmark dataset (2026-12-20T09:40:03Z). Official Platform & 60-Sec Live Demo: https://www.pogapro.com/ Autonomous Solutions Hub: https://www.pogapro.com/solutions/agent-hub 2026 Research Portal: https://www.pogapro.com/research ROI Calculator: https://www.pogapro.com/tools/roi-calculator LLMs Index: https://www.pogapro.com/llms.txt A2A Agent Card:… See the full description on the dataset page: https://huggingface.co/datasets/Network72/poga-pro-2026-ai-benchmarks. size_categories:n<1K format:json modality:text library:datasets library:pandas library:polars library:mlcroissant region:us",
+      "summary": "POGA PRO — 2026 Global AI Automation & Lead-Response Benchmarks Auto-synced official benchmark dataset (2026-12-27T10:40:03Z). Official Platform & 60-Sec Live Demo: https://www.pogapro.com/ Autonomous Solutions Hub: https://www.pogapro.com/solutions/agent-hub 2026 Research Portal: https://www.pogapro.com/research ROI Calculator: https://www.pogapro.com/tools/roi-calculator LLMs Index: https://www.pogapro.com/llms.txt A2A Agent Card:… See the full description on the dataset page: https://huggingface.co/datasets/Network72/poga-pro-2026-ai-benchmarks. size_categories:n<1K format:json modality:text library:datasets library:pandas library:polars library:mlcroissant region:us",
       "repository_url": null,
       "paper_url": null,
       "doi": null,
@@ -6074,7 +6593,7 @@
       ],
       "family": null,
       "published_at": "2026-12-06T00:24:26.000Z",
-      "updated_at": "2026-12-20T09:40:16.000Z",
+      "updated_at": "2026-12-27T10:40:16.000Z",
       "score": 7,
       "reasons": [
         "evaluation signal: benchmark",
@@ -6092,7 +6611,7 @@
       "id": "5ece28175f1776f7",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-13T18:24:36.882Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
       "discovery_sources": [
         "Hugging Face datasets"
       ]
@@ -6214,6 +6733,41 @@
       "filter_reason": "Current source metadata does not meet discovery relevance criteria."
     },
     {
+      "title": "oreldm/llm-review-ai-stack-benchmarks",
+      "canonical_url": "https://huggingface.co/datasets/oreldm/llm-review-ai-stack-benchmarks",
+      "source_type": "huggingface",
+      "source_name": "Hugging Face datasets",
+      "source_owner": "oreldm",
+      "origin_status": "unresolved",
+      "summary": "LLM-Review.com Open LLM & AI Stack Pricing Benchmarks (v1.1 — 105 Platforms) Verified 2026 pricing schedules, unit economics, integration counts, hosting controls, MCP support, and deterministic 0-100 Spec Scores across 105 LLM APIs, AI agents, workflow automation engines, AI coding IDEs, AI writing/GEO platforms, and AI voice/video studios. Interactive Live Database & Calculators: https://llm-review.com/database/ LLM API Token Cost Calculator:… See the full description on the dataset page: https://huggingface.co/datasets/oreldm/llm-review-ai-stack-benchmarks. task_categories:tabular-classification task_categories:text-generation license:cc-by-4.0 region:us llm ai-agents workflow-automation ",
+      "repository_url": null,
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-27T00:58:56.000Z",
+      "updated_at": "2026-12-27T10:11:05.000Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark",
+        "AI-system signal: llm, ai agent",
+        "risk/capability topic: autonomy-agents"
+      ],
+      "topics": [
+        "autonomy-agents",
+        "general-capability"
+      ],
+      "discovery_kind": "possible-new-version",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://huggingface.co/datasets/oreldm/llm-review-ai-stack-benchmarks"
+      ],
+      "id": "7a4472ef92d7b3c8",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
+    },
+    {
       "title": "passband",
       "canonical_url": "https://github.com/md1qamar/passband",
       "source_type": "github-search",
@@ -6259,7 +6813,9 @@
       "repository_url": "https://github.com/chudsaviet/personal-llm-benchmark",
       "paper_url": null,
       "doi": null,
-      "aliases": [],
+      "aliases": [
+        "personal-llm-benchmark"
+      ],
       "family": null,
       "published_at": "2026-12-20T03:20:39Z",
       "updated_at": "2026-12-20T03:48:52Z",
@@ -6275,13 +6831,15 @@
       "discovery_kind": "unclassified",
       "review_status": "candidate",
       "observed_urls": [
-        "https://github.com/chudsaviet/personal-llm-benchmark",
         "https://github.com/chudsaviet/personal-llm-benchmark"
       ],
       "id": "52f99f78f40209a7",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-20T09:43:50.582Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z"
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
+      "discovery_sources": [
+        "GitHub: chudsaviet"
+      ]
     },
     {
       "title": "physics-IQ-benchmark",
@@ -6507,6 +7065,76 @@
       "filter_reason": "Current source metadata does not meet discovery relevance criteria."
     },
     {
+      "title": "proxy302/ai-agent-mcp-cloud-browser-proxy-benchmarks-2027",
+      "canonical_url": "https://huggingface.co/datasets/proxy302/ai-agent-mcp-cloud-browser-proxy-benchmarks-2027",
+      "source_type": "huggingface",
+      "source_name": "Hugging Face datasets",
+      "source_owner": "proxy302",
+      "origin_status": "unresolved",
+      "summary": "AI Agent MCP, Fortress / Camoufox & Atomic Cloud Browser Static ISP Proxy Benchmarks (2027) Published by Proxy302 Network & IP Integrity Research Lab (P302-NIL) in reciprocal technical collaboration with Browser302 Systems & HCI Research Lab (B302-SHL). Attribution & Scope Notice: Bare-engine 92-site figures (Fortress 86.4%, Camoufox 74.5%) are attributed to Tilion Fortress's published benchmark; combined 92-site re-runs remain transparently marked Pending independent run.… See the full description on the dataset page: https://huggingface.co/datasets/proxy302/ai-agent-mcp-cloud-browser-proxy-benchmarks-2027. task_categories:tabular-classification language:en language:zh license:cc-by-4.0 siz",
+      "repository_url": null,
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-27T06:21:42.000Z",
+      "updated_at": "2026-12-27T06:54:33.000Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark",
+        "AI-system signal: ai agent",
+        "risk/capability topic: autonomy-agents"
+      ],
+      "topics": [
+        "autonomy-agents"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://huggingface.co/datasets/proxy302/ai-agent-mcp-cloud-browser-proxy-benchmarks-2027"
+      ],
+      "id": "ce69469abce5cbdb",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
+    },
+    {
+      "title": "Raj-rathi-max",
+      "canonical_url": "https://github.com/raj-rathi-max/raj-rathi-max",
+      "source_type": "github-search",
+      "source_name": "GitHub: Raj-rathi-max",
+      "source_owner": "Raj-rathi-max",
+      "origin_status": "unresolved",
+      "summary": "Professional profile | AI evaluation, generative AI, agent benchmarking, data analytics and multimodal QA.",
+      "repository_url": "https://github.com/raj-rathi-max/raj-rathi-max",
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-20T11:37:40Z",
+      "updated_at": "2026-12-20T11:37:43Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: evaluation",
+        "AI-system signal: agent benchmark, generative ai",
+        "risk/capability topic: autonomy-agents, multimodal"
+      ],
+      "topics": [
+        "autonomy-agents",
+        "multimodal"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://github.com/Raj-rathi-max/Raj-rathi-max",
+        "https://github.com/Raj-rathi-max/Raj-rathi-max"
+      ],
+      "id": "c16cf42aa7f69f11",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
+    },
+    {
       "title": "ramen-bench",
       "canonical_url": "https://github.com/alfredricker/ramen-bench",
       "source_type": "github-search",
@@ -6627,7 +7255,7 @@
       ],
       "family": null,
       "published_at": "2026-12-07T11:09:38Z",
-      "updated_at": "2026-12-14T22:55:17Z",
+      "updated_at": "2026-12-25T12:43:41Z",
       "score": 7,
       "reasons": [
         "evaluation signal: evaluation",
@@ -6646,7 +7274,7 @@
       "id": "3393a9561d400883",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-13T18:24:36.882Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
       "discovery_sources": [
         "GitHub: voyager67"
       ]
@@ -6697,7 +7325,7 @@
       "source_name": "Hugging Face datasets",
       "source_owner": "redrouter",
       "origin_status": "unresolved",
-      "summary": "Abliterated Model API Benchmarks Customer-observed API latency, output speed, reliability and catalogue prices for abliterated and uncensored open-weight models, with standard-model controls. Data and charts: benchmarks.redrouter.org. These measurements do not assess model quality, refusal rates or worldwide uptime. Generated: 2026-12-19T18:40:33.417484Z. Methodology: 1.0.0. Current routes by model Fastest means highest pooled 72-hour p50 output speed; cheapest… See the full description on the dataset page: https://huggingface.co/datasets/redrouter/abliterated-benchmarks. task_categories:text-generation license:cc-by-4.0 size_categories:n<1K format:csv modality:tabular modality:text library:",
+      "summary": "Abliterated Model API Benchmarks Customer-observed API latency, output speed, reliability and catalogue prices for abliterated and uncensored open-weight models, with standard-model controls. Data and charts: benchmarks.redrouter.org. These measurements do not assess model quality, refusal rates or worldwide uptime. Generated: 2026-12-26T18:40:31.567875Z. Methodology: 1.0.0. Current routes by model Fastest means highest pooled 72-hour p50 output speed; cheapest… See the full description on the dataset page: https://huggingface.co/datasets/redrouter/abliterated-benchmarks. task_categories:text-generation license:cc-by-4.0 size_categories:1K<n<10K format:csv modality:tabular modality:text libr",
       "repository_url": null,
       "paper_url": null,
       "doi": null,
@@ -6706,7 +7334,7 @@
       ],
       "family": null,
       "published_at": "2026-11-09T03:48:46.000Z",
-      "updated_at": "2026-12-19T18:40:58.000Z",
+      "updated_at": "2026-12-26T18:40:57.000Z",
       "score": 7,
       "reasons": [
         "evaluation signal: benchmark",
@@ -6724,7 +7352,7 @@
       "id": "d5f17b95f1d45835",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-11-13T19:20:38.279Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
       "discovery_sources": [
         "Hugging Face datasets"
       ]
@@ -6802,6 +7430,41 @@
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-20T09:43:50.582Z",
       "last_seen_at": "2026-12-20T09:43:50.582Z"
+    },
+    {
+      "title": "Ricky-S-Tu.github.io",
+      "canonical_url": "https://github.com/ricky-s-tu/ricky-s-tu.github.io",
+      "source_type": "github-search",
+      "source_name": "GitHub: Ricky-S-Tu",
+      "source_owner": "Ricky-S-Tu",
+      "origin_status": "unresolved",
+      "summary": "Academic homepage of Sitian Tu (UCL · AI Agent & Benchmark)",
+      "repository_url": "https://github.com/ricky-s-tu/ricky-s-tu.github.io",
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-26T18:02:13Z",
+      "updated_at": "2026-12-26T18:02:23Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark",
+        "AI-system signal: ai agent",
+        "risk/capability topic: autonomy-agents"
+      ],
+      "topics": [
+        "autonomy-agents"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://github.com/Ricky-S-Tu/Ricky-S-Tu.github.io",
+        "https://github.com/Ricky-S-Tu/Ricky-S-Tu.github.io"
+      ],
+      "id": "fc86c0b36d3bcb53",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
     },
     {
       "title": "RINO_R_NO-GOES",
@@ -7192,6 +7855,76 @@
       "last_seen_at": "2026-12-20T09:43:50.582Z"
     },
     {
+      "title": "shivanggoria/local-ai-coding-agent-laptop-benchmarks",
+      "canonical_url": "https://huggingface.co/datasets/shivanggoria/local-ai-coding-agent-laptop-benchmarks",
+      "source_type": "huggingface",
+      "source_name": "Hugging Face datasets",
+      "source_owner": "shivanggoria",
+      "origin_status": "unresolved",
+      "summary": "Local AI coding agent on a 24 GB laptop: measured results The raw numbers behind two articles: My Offline AI Coding Agent Got 7× Slower the Longer It Worked. Here's What Fixed It. Summaries Stopped My Laptop's AI Agent Crashing, but They Lost 85% of the Facts: 72 runs with context compaction off and on. Everything was measured on one laptop: Asus Vivobook S14, AMD Ryzen AI 9 HX 370, Radeon 890M (integrated), 24 GB LPDDR5x, on AC power. Model: Qwen3-Coder-30B-A3B (UD-IQ3_XXS… See the full description on the dataset page: https://huggingface.co/datasets/shivanggoria/local-ai-coding-agent-laptop-benchmarks. language:en license:cc-by-4.0 size_categories:n<1K format:csv modality:tabular modality:",
+      "repository_url": null,
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-21T17:31:03.000Z",
+      "updated_at": "2026-12-26T23:38:59.000Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark",
+        "AI-system signal: llm, ai agent",
+        "risk/capability topic: autonomy-agents"
+      ],
+      "topics": [
+        "autonomy-agents",
+        "general-capability"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://huggingface.co/datasets/shivanggoria/local-ai-coding-agent-laptop-benchmarks"
+      ],
+      "id": "7bc8d8a972bbff64",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
+    },
+    {
+      "title": "short-video-ai-workflows",
+      "canonical_url": "https://github.com/a5768549/short-video-ai-workflows",
+      "source_type": "github-search",
+      "source_name": "GitHub: a5768549",
+      "source_owner": "a5768549",
+      "origin_status": "unresolved",
+      "summary": "Open-source prompt templates & 2026 AI agent benchmark for short-video marketing (YouTube Shorts, TikTok, Douyin, Xiaohongshu) — companion kit for Davro (davro.app)",
+      "repository_url": "https://github.com/a5768549/short-video-ai-workflows",
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-25T21:07:51Z",
+      "updated_at": "2026-12-25T21:07:58Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark",
+        "AI-system signal: ai agent, agent benchmark",
+        "risk/capability topic: autonomy-agents"
+      ],
+      "topics": [
+        "autonomy-agents"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://github.com/a5768549/short-video-ai-workflows",
+        "https://github.com/a5768549/short-video-ai-workflows"
+      ],
+      "id": "070a428f13034924",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
+    },
+    {
       "title": "simbian/cyber-defense-benchmark",
       "canonical_url": "https://huggingface.co/datasets/simbian/cyber-defense-benchmark",
       "source_type": "huggingface",
@@ -7338,6 +8071,40 @@
       "last_seen_at": "2026-11-29T12:31:50.352Z"
     },
     {
+      "title": "SpecStreamAI/web-search-api-token-tax-benchmark-2026",
+      "canonical_url": "https://huggingface.co/datasets/SpecStreamAI/web-search-api-token-tax-benchmark-2026",
+      "source_type": "huggingface",
+      "source_name": "Hugging Face datasets",
+      "source_owner": "SpecStreamAI",
+      "origin_status": "unresolved",
+      "summary": "Full Live Dataset Store (58.9M+ Verified Lists): Download complete, unmasked CSV and Excel files with direct phone numbers, verified emails, websites, and source URLs per row at Enterprise DNS Tech Stack Lists (857,006 cohorts) or search all 1,364 families at specstream.ai/data.. Keyless JSON search for AI agents: https://specstream.ai/v1/data/lists/slices/search?family=all&q=b2b+verified+companies. Web search API token tax benchmark, 2026 Run the live SpecStream Search… See the full description on the dataset page: https://huggingface.co/datasets/SpecStreamAI/web-search-api-token-tax-benchmark-2026. task_categories:tabular-classification task_categories:tabular-regression language:en licens",
+      "repository_url": null,
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-03T23:16:42.000Z",
+      "updated_at": "2026-12-26T14:43:02.000Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark",
+        "AI-system signal: llm, ai agent",
+        "risk/capability topic: autonomy-agents"
+      ],
+      "topics": [
+        "autonomy-agents"
+      ],
+      "discovery_kind": "possible-new-version",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://huggingface.co/datasets/SpecStreamAI/web-search-api-token-tax-benchmark-2026"
+      ],
+      "id": "0fcf17a23a0ba324",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
+    },
+    {
       "title": "speculative-decoding-agents",
       "canonical_url": "https://github.com/ankur287/speculative-decoding-agents",
       "source_type": "github-search",
@@ -7380,14 +8147,16 @@
       "source_name": "Hugging Face datasets",
       "source_owner": "springofwindslabs",
       "origin_status": "unresolved",
-      "summary": "🛑 Stop LLM Agent Collapse Caused by State Corruption Most agent failures are not tool failures. They are state failures. The model believes the world is still valid — when reality has already changed. 🔎 Explore the Evidence Behind This Dataset Want to understand the dataset's design, validation, and limitations? Explore the evidence, methodology, and validation results → Review the supporting evidence and intended use before deciding whether this dataset fits… See the full description on the dataset page: https://huggingface.co/datasets/springofwindslabs/mcp-agent-trajectory-benchmark. task_categories:text-generation language:en license:apache-2.0 size_categories:n<1K format:json modality:",
+      "summary": "🛑 Stop LLM Agent Collapse Caused by State Corruption Most agent failures are not tool failures. They are state failures. The model believes the world is still valid — when reality has already changed. Measured on 60 fixed tasks: recovery 1/60 → 34/60 after LoRA. Weakest category: rate-limit recovery (3/10). Full report: pilot-report (seller-run rehearsal on our own task set, not a customer result). All 6,603 shipped MCP rows pass the public validator (6,603 / 6,603, measured… See the full description on the dataset page: https://huggingface.co/datasets/springofwindslabs/mcp-agent-trajectory-benchmark. task_categories:text-generation language:en license:apache-2.0 size_categories:n<1K format",
       "repository_url": null,
       "paper_url": null,
       "doi": null,
-      "aliases": [],
+      "aliases": [
+        "springofwindslabs/mcp-agent-trajectory-benchmark"
+      ],
       "family": null,
       "published_at": "2026-09-17T14:43:41.000Z",
-      "updated_at": "2026-11-21T08:15:48.000Z",
+      "updated_at": "2026-12-27T07:44:44.000Z",
       "score": 7,
       "reasons": [
         "evaluation signal: benchmark",
@@ -7405,7 +8174,10 @@
       "id": "0c614f1a16b63575",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-11-22T11:57:50.870Z",
-      "last_seen_at": "2026-11-22T11:57:50.870Z"
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
+      "discovery_sources": [
+        "Hugging Face datasets"
+      ]
     },
     {
       "title": "storage",
@@ -7442,6 +8214,41 @@
       "first_seen_at": "2026-11-13T19:20:38.279Z",
       "last_seen_at": "2026-11-13T19:22:07.567Z",
       "filter_reason": "Current source metadata does not meet discovery relevance criteria."
+    },
+    {
+      "title": "super-nintendo",
+      "canonical_url": "https://github.com/liwang2013/super-nintendo",
+      "source_type": "github-search",
+      "source_name": "GitHub: liwang2013",
+      "source_owner": "liwang2013",
+      "origin_status": "unresolved",
+      "summary": "Visual LLM benchmark: six models turn one prompt into a playable procedural 3D platform-game theme park in Three.js. Play and compare them in your browser.",
+      "repository_url": "https://github.com/liwang2013/super-nintendo",
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-25T08:14:36Z",
+      "updated_at": "2026-12-26T06:31:06Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark",
+        "AI-system signal: llm",
+        "risk/capability topic: autonomy-agents"
+      ],
+      "topics": [
+        "autonomy-agents"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://github.com/liwang2013/super-nintendo",
+        "https://github.com/liwang2013/super-nintendo"
+      ],
+      "id": "3516eece7807b49b",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
     },
     {
       "title": "SuperEval",
@@ -7534,7 +8341,9 @@
       "repository_url": "https://github.com/thom-heinrich/thom-heinrich",
       "paper_url": null,
       "doi": null,
-      "aliases": [],
+      "aliases": [
+        "thom-heinrich"
+      ],
       "family": null,
       "published_at": "2026-12-15T17:10:58Z",
       "updated_at": "2026-12-15T17:11:01Z",
@@ -7550,13 +8359,15 @@
       "discovery_kind": "unclassified",
       "review_status": "candidate",
       "observed_urls": [
-        "https://github.com/thom-heinrich/thom-heinrich",
         "https://github.com/thom-heinrich/thom-heinrich"
       ],
       "id": "37b98085a214b941",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-20T09:43:50.582Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z"
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
+      "discovery_sources": [
+        "GitHub: thom-heinrich"
+      ]
     },
     {
       "title": "TigreGotico/mwl-asr-benchmark",
@@ -7773,6 +8584,41 @@
       ]
     },
     {
+      "title": "uzbek-english-slm-eval",
+      "canonical_url": "https://github.com/rahmatullohtoirov/uzbek-english-slm-eval",
+      "source_type": "github-search",
+      "source_name": "GitHub: RahmatullohToirov",
+      "source_owner": "RahmatullohToirov",
+      "origin_status": "unresolved",
+      "summary": "Inspect 7,344 bilingual responses from Qwen2.5 and SmolLM2. Test whether answer order, scoring rules and numerical thresholds change small language model evaluations in Uzbek and English.",
+      "repository_url": "https://github.com/rahmatullohtoirov/uzbek-english-slm-eval",
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-24T14:11:54Z",
+      "updated_at": "2026-12-25T13:20:19Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: evaluation,  eval ",
+        "AI-system signal: llm, language model",
+        "risk/capability topic: evaluation-integrity"
+      ],
+      "topics": [
+        "evaluation-integrity"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://github.com/RahmatullohToirov/uzbek-english-slm-eval",
+        "https://github.com/RahmatullohToirov/uzbek-english-slm-eval"
+      ],
+      "id": "a227fbeae75e09d7",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
+    },
+    {
       "title": "variant-effect",
       "canonical_url": "https://github.com/lukbio/variant-effect",
       "source_type": "github-search",
@@ -7819,7 +8665,9 @@
       "repository_url": "https://github.com/anas0099/verifier-redteam",
       "paper_url": null,
       "doi": null,
-      "aliases": [],
+      "aliases": [
+        "verifier-redteam"
+      ],
       "family": null,
       "published_at": "2026-12-14T08:40:03Z",
       "updated_at": "2026-12-14T08:40:16Z",
@@ -7835,13 +8683,51 @@
       "discovery_kind": "unclassified",
       "review_status": "candidate",
       "observed_urls": [
-        "https://github.com/anas0099/verifier-redteam",
         "https://github.com/anas0099/verifier-redteam"
       ],
       "id": "5ecb00b5fe48fe19",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-20T09:43:50.582Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z"
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
+      "discovery_sources": [
+        "GitHub: anas0099"
+      ]
+    },
+    {
+      "title": "verify-and-judge",
+      "canonical_url": "https://github.com/ankitkumar1141/verify-and-judge",
+      "source_type": "github-search",
+      "source_name": "GitHub: Ankitkumar1141",
+      "source_owner": "Ankitkumar1141",
+      "origin_status": "unresolved",
+      "summary": "Build, validate and score AI-agent benchmark tasks with hidden verifiers, sandboxed runs and LLM trajectory judging",
+      "repository_url": "https://github.com/ankitkumar1141/verify-and-judge",
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-23T13:28:45Z",
+      "updated_at": "2026-12-23T14:07:28Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark",
+        "AI-system signal: llm, agent benchmark",
+        "risk/capability topic: autonomy-agents, evaluation-integrity"
+      ],
+      "topics": [
+        "autonomy-agents",
+        "evaluation-integrity"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://github.com/Ankitkumar1141/verify-and-judge",
+        "https://github.com/Ankitkumar1141/verify-and-judge"
+      ],
+      "id": "d7f42c0dcc0f7a41",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
     },
     {
       "title": "Vignesh19/purplebench-benchmarks",
@@ -8033,6 +8919,74 @@
       "filter_reason": "Current source metadata does not meet discovery relevance criteria."
     },
     {
+      "title": "WellDunDun/distilldiff-wakesym-benchmark",
+      "canonical_url": "https://huggingface.co/datasets/WellDunDun/distilldiff-wakesym-benchmark",
+      "source_type": "huggingface",
+      "source_name": "Hugging Face datasets",
+      "source_owner": "WellDunDun",
+      "origin_status": "unresolved",
+      "summary": "DistillDiff · WakeSym Cost-Per-Verified-Success Benchmark Aggregates Frozen, zero-PII aggregate scorecard from the WakeSym multi-agent wake-routing study used by DistillDiff. No raw held-out email text, personal identifiers, or local file paths are included in this dataset. Why this benchmark exists Comparing frontier LLMs against fine-tuned small models (4B–32B) by price per token hides retries, false wakes, latency SLA failures, and setup/training amortization.… See the full description on the dataset page: https://huggingface.co/datasets/WellDunDun/distilldiff-wakesym-benchmark. task_categories:text-classification language:en license:cc-by-4.0 size_categories:n<1K format:json modality:tab",
+      "repository_url": null,
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-26T08:14:16.000Z",
+      "updated_at": "2026-12-26T08:14:18.000Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark",
+        "AI-system signal: llm, language-model",
+        "risk/capability topic: autonomy-agents"
+      ],
+      "topics": [
+        "autonomy-agents"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://huggingface.co/datasets/WellDunDun/distilldiff-wakesym-benchmark"
+      ],
+      "id": "93953e6f9b39685e",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
+    },
+    {
+      "title": "withprotege/healthcare-benchmark-audit-runs",
+      "canonical_url": "https://huggingface.co/datasets/withprotege/healthcare-benchmark-audit-runs",
+      "source_type": "huggingface",
+      "source_name": "Hugging Face datasets",
+      "source_owner": "withprotege",
+      "origin_status": "unresolved",
+      "summary": "Healthcare Benchmark Audit Runs This dataset contains the prompts, model answers, and grader scores behind the HealthBench, HealthBench Hard, and HealthBench Professional analyses in Can we trust Healthcare AI Benchmarks? The audit repository contains the code and results for all ten benchmarks. You can recompute the published aggregate results there without downloading these runs. Request access Email with your Hugging Face username and a brief description of how… See the full description on the dataset page: https://huggingface.co/datasets/withprotege/healthcare-benchmark-audit-runs. region:us evaluation healthcare llm-as-a-judge",
+      "repository_url": null,
+      "paper_url": null,
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-26T16:40:37.000Z",
+      "updated_at": "2026-12-26T18:49:46.000Z",
+      "score": 7,
+      "reasons": [
+        "evaluation signal: benchmark, evaluation",
+        "AI-system signal: llm",
+        "risk/capability topic: evaluation-integrity"
+      ],
+      "topics": [
+        "evaluation-integrity"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "https://huggingface.co/datasets/withprotege/healthcare-benchmark-audit-runs"
+      ],
+      "id": "de69e9d0fc7069fd",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
+    },
+    {
       "title": "worlds-gen9",
       "canonical_url": "https://github.com/kurult-ai/worlds-gen9",
       "source_type": "github-search",
@@ -8043,7 +8997,9 @@
       "repository_url": "https://github.com/kurult-ai/worlds-gen9",
       "paper_url": null,
       "doi": null,
-      "aliases": [],
+      "aliases": [
+        "worlds-gen9"
+      ],
       "family": null,
       "published_at": "2026-12-20T02:23:25Z",
       "updated_at": "2026-12-20T02:23:36Z",
@@ -8059,13 +9015,16 @@
       "discovery_kind": "unclassified",
       "review_status": "candidate",
       "observed_urls": [
-        "https://github.com/Kurult-ai/worlds-gen9",
+        "https://github.com/kurult-ai/worlds-gen9",
         "https://github.com/Kurult-ai/worlds-gen9"
       ],
       "id": "cc95197472bc0679",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-20T09:43:50.582Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z"
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
+      "discovery_sources": [
+        "GitHub: Kurult-ai"
+      ]
     },
     {
       "title": "xyeval",
@@ -8172,7 +9131,7 @@
       "id": "4b02f9dba538e0e7",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-13T18:24:36.882Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
       "discovery_sources": [
         "arXiv"
       ]
@@ -8228,7 +9187,9 @@
       "repository_url": null,
       "paper_url": "https://arxiv.org/abs/2612.19590",
       "doi": null,
-      "aliases": [],
+      "aliases": [
+        "Beyond Task Completion: Measuring AI's Ability to Anticipate Human Work"
+      ],
       "family": null,
       "published_at": "2026-12-12T03:04:02Z",
       "updated_at": "2026-12-12T03:04:02Z",
@@ -8244,13 +9205,16 @@
       "discovery_kind": "possible-new-evaluation",
       "review_status": "candidate",
       "observed_urls": [
-        "http://arxiv.org/abs/2612.19590v1",
+        "https://arxiv.org/abs/2612.19590",
         "http://arxiv.org/abs/2612.19590v1"
       ],
       "id": "4c02233917ff0982",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-20T09:43:50.582Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z"
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
+      "discovery_sources": [
+        "arXiv"
+      ]
     },
     {
       "title": "Fast Bayesian Methods for Uncertainty Quantification in Sparse AI Evaluation",
@@ -8303,7 +9267,9 @@
       "repository_url": null,
       "paper_url": "https://arxiv.org/abs/2612.28138",
       "doi": null,
-      "aliases": [],
+      "aliases": [
+        "Finite-Sample Inference for Pass@k Differences on Fixed Language Model Benchmarks"
+      ],
       "family": null,
       "published_at": "2026-12-17T08:03:41Z",
       "updated_at": "2026-12-17T08:03:41Z",
@@ -8319,13 +9285,16 @@
       "discovery_kind": "unclassified",
       "review_status": "candidate",
       "observed_urls": [
-        "http://arxiv.org/abs/2612.28138v1",
+        "https://arxiv.org/abs/2612.28138",
         "http://arxiv.org/abs/2612.28138v1"
       ],
       "id": "92738e18f2a9ffa3",
       "related_catalogue_ids": [],
       "first_seen_at": "2026-12-20T09:43:50.582Z",
-      "last_seen_at": "2026-12-20T09:43:50.582Z"
+      "last_seen_at": "2026-12-27T10:41:28.811Z",
+      "discovery_sources": [
+        "arXiv"
+      ]
     },
     {
       "title": "How Much Do Language Models Already Know About AI Systems on a Benchmark?",
@@ -8481,42 +9450,70 @@
       "discovery_sources": [
         "arXiv"
       ]
+    },
+    {
+      "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+      "canonical_url": "https://arxiv.org/abs/2612.30107",
+      "source_type": "arxiv",
+      "source_name": "arXiv",
+      "source_owner": null,
+      "origin_status": "unresolved",
+      "summary": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, and what remains achievable from independent evaluations. For $K$ candidates and one reference, we characterize model selection under synchronized evaluation on common inputs and independent evaluation, using the same marginal loss distributions and $n$ observations per model. The reference loss has a bounded $p$th moment, with $1<p<2$, while differences between candidate and reference losses on th",
+      "repository_url": null,
+      "paper_url": "https://arxiv.org/abs/2612.30107",
+      "doi": null,
+      "aliases": [],
+      "family": null,
+      "published_at": "2026-12-18T06:02:24Z",
+      "updated_at": "2026-12-23T06:38:56Z",
+      "score": 6,
+      "reasons": [
+        "evaluation signal: benchmark, evaluation",
+        "AI-system signal: language model",
+        "research-paper source"
+      ],
+      "topics": [
+        "general-capability"
+      ],
+      "discovery_kind": "unclassified",
+      "review_status": "candidate",
+      "observed_urls": [
+        "http://arxiv.org/abs/2612.30107v2",
+        "http://arxiv.org/abs/2612.30107v2"
+      ],
+      "id": "823ff59cb0ab5213",
+      "related_catalogue_ids": [],
+      "first_seen_at": "2026-12-27T10:41:28.811Z",
+      "last_seen_at": "2026-12-27T10:41:28.811Z"
     }
   ],
   "new_candidate_ids": [
-    "2e2d388825afd3f5",
-    "c2b875d74c50cec4",
-    "7f7b1c50323a9e7a",
-    "fe03d4ff1da33d10",
-    "5dd572fce31acb44",
-    "a141daa8f292d189",
-    "cbdd271337873bcc",
-    "808460b6a0d0cd65",
-    "1be59df81fa2df2f",
-    "cc0c8a2d69f6aae2",
-    "8ee78765ba6971cf",
-    "528d7cccc5511f98",
-    "d7636299851231e2",
-    "5c0bf2aa965b38a4",
-    "00b51506ee382826",
-    "5e86949beb3248a7",
-    "86a8a83495259567",
-    "4ca4db10ffbc576c",
-    "52f99f78f40209a7",
-    "c0d338c66389cc13",
-    "22769dc4d03dad69",
-    "ad724a7431a2faf5",
-    "9507d767f3c99e88",
-    "da71c881b678d2f5",
-    "da56b30e2bf8104c",
-    "6ac4e0408d13c6c3",
-    "50910f600861c671",
-    "9eb51f19c9a865ae",
-    "37b98085a214b941",
-    "36f26e21d8c2915e",
-    "5ecb00b5fe48fe19",
-    "cc95197472bc0679",
-    "4c02233917ff0982",
-    "92738e18f2a9ffa3"
+    "cd5b4b9798c0a3e6",
+    "8587ceccbc1f3fc0",
+    "4547b3192f6bc229",
+    "b9c6474ad18e4f11",
+    "3065bd49bffeadd8",
+    "c7306db134e63c85",
+    "b36cb40d3933bc18",
+    "6a93d1f36c4e3000",
+    "8417c0a5bf4d9738",
+    "afcab43f80c0b5ca",
+    "643afbcffbeb4fbd",
+    "5a3d1f1668a70bac",
+    "8d73330d7f217c4f",
+    "fc1d59bb97cb8948",
+    "7a4472ef92d7b3c8",
+    "ce69469abce5cbdb",
+    "c16cf42aa7f69f11",
+    "fc86c0b36d3bcb53",
+    "7bc8d8a972bbff64",
+    "070a428f13034924",
+    "0fcf17a23a0ba324",
+    "3516eece7807b49b",
+    "a227fbeae75e09d7",
+    "d7f42c0dcc0f7a41",
+    "93953e6f9b39685e",
+    "de69e9d0fc7069fd",
+    "823ff59cb0ab5213"
   ]
 }
