@@ -1,13 +1,14 @@
 {
   "schema_version": "1.2.0",
-  "generated_at": "2026-12-20T08:29:00.258Z",
+  "generated_at": "2026-12-27T09:02:40.305Z",
   "inspect_source_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
   "policy": "Confirmed 404/410 responses are treated as missing only after a GET verification. Access restrictions, rate limits, timeouts and server errors are reported separately and do not by themselves establish that a source is broken.",
   "totals": {
     "catalogue_records": 347,
     "unique_urls": 635,
     "critical_urls": 108,
-    "reachable": 632,
+    "reachable": 631,
+    "transient": 1,
     "restricted": 2,
     "network-error": 1,
     "critical_missing": 0,
@@ -16,6 +17,24 @@
   "critical_failures": [],
   "reviewed_failures": [],
   "exceptions": [
+    {
+      "url": "https://doi.org/10.1038/sdata.2018.251",
+      "roles": [
+        "paper",
+        "paper_authors",
+        "preferred-source"
+      ],
+      "records": [
+        "inspect:vqa_rad"
+      ],
+      "critical": false,
+      "status": 503,
+      "category": "transient",
+      "method": "HEAD",
+      "final_url": "https://www.nature.com/articles/sdata2018251",
+      "elapsed_ms": 67,
+      "error": null
+    },
     {
       "url": "https://huggingface.co/datasets/livebench/%7Bmath,reasoning,coding,language,data_analysis,instruction_following%7D",
       "roles": [
@@ -29,7 +48,7 @@
       "category": "restricted",
       "method": "HEAD",
       "final_url": "https://huggingface.co/datasets/livebench/%7Bmath,reasoning,coding,language,data_analysis,instruction_following%7D",
-      "elapsed_ms": 80,
+      "elapsed_ms": 95,
       "error": null
     },
     {
@@ -45,7 +64,7 @@
       "category": "restricted",
       "method": "HEAD",
       "final_url": "https://openreview.net/pdf?id=2GmDdhBdDk",
-      "elapsed_ms": 100,
+      "elapsed_ms": 81,
       "error": null
     },
     {
@@ -62,7 +81,7 @@
       "status": null,
       "category": "network-error",
       "method": "GET",
-      "elapsed_ms": 20607,
+      "elapsed_ms": 20851,
       "error": "fetch failed"
     }
   ]

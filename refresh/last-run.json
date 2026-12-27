@@ -1,9 +1,9 @@
 {
   "schema_version": "2.1.0",
   "status": "completed",
-  "refreshed_at": "2026-12-20T08:29:00.328Z",
-  "source_observed_at": "2026-12-20T08:28:01.303Z",
-  "generated_at": "2026-12-20T08:28:01.303Z",
+  "refreshed_at": "2026-12-27T09:02:40.370Z",
+  "source_observed_at": "2026-12-27T09:01:46.218Z",
+  "generated_at": "2026-12-27T09:01:46.218Z",
   "inspect_source_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
   "records": 347,
   "source_groups": 227,
@@ -45,11 +45,11 @@
     "unresolved_records": 0
   },
   "source_links": {
-    "audited_at": "2026-12-20T08:29:00.258Z",
+    "audited_at": "2026-12-27T09:02:40.305Z",
     "unique_urls": 635,
-    "reachable": 632,
+    "reachable": 631,
     "restricted": 2,
-    "transient": 1,
+    "transient": 2,
     "critical_missing": 0,
     "reviewed_missing": 0
   }

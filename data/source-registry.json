@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-20T08:28:05.269Z",
+  "generated_at": "2026-12-27T09:01:50.254Z",
   "inspect_source_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
   "policy": "Hosting and registry stewardship are provenance, not authorship. Paper affiliations are reported separately from evaluation-developer attribution. Unknown origin remains explicit.",
   "stats": {
@@ -14103,7 +14103,7 @@
       "status": "paper-only",
       "resolution_method": "associated-paper-metadata",
       "origin": {
-        "name": "Associated paper authors",
+        "name": "Mateo Rojas-Carulla, Julia Bazińska, Henrique Da Silva Gameiro et al.",
         "organization": null,
         "organizations": [],
         "entity_type": "authors",
@@ -18515,7 +18515,7 @@
     }
   },
   "paper_metadata": {
-    "refreshed_at": "2026-12-20T08:28:05.899Z",
+    "refreshed_at": "2026-12-27T09:01:50.322Z",
     "pending": [],
     "failures": []
   }
